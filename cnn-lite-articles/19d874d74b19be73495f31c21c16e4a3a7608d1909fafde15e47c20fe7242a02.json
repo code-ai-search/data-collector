@@ -1,0 +1,85 @@
+{
+  "url": "https://lite.cnn.com/2026/11/29/asia/north-korea-hacking-capabilities-intl-hnk-dst",
+  "title": "How North Korea built the world’s best army of hackers | CNN",
+  "date": "2026-11-29T15:43:14.152925+00:00",
+  "authors": [
+    "Jessie Yeung"
+  ],
+  "text": "It’s one of the poorest and most secretive countries on Earth, where most people have no access to the outside world. Even the elite few with phones or computers are limited to a censored intranet, and watching foreign TV shows or movies is a crime.\n\nSo how did North Korea become the world’s most formidable hacking force?\n\nThe country’s cyber militia made its splashy introduction to the world more than a decade ago with an audacious attack on a Hollywood giant. Last month it executed its biggest heist, according to US officials, stealing $6 billion worth of cryptocurrency fromBinance, the world’s largest crypto exchange. That would raise the amount it has stolen to date to $13 billion. Pyongyang denied involvement.\n\nThrough these lucrative thefts, authoritarian leader Kim Jong Un has managed to fund his nuclear ambitions in violation of international law and despite heavy sanctions, analysts say.\n\n“They’re kind of in a league of their own,” said Nick Carlsen, a senior investigator at crypto-tracing firm TRM Labs. “This idea of using a state cyber-espionage unit to conduct theft, to basically do pure criminal activity – nobody else does that.”\n\nInformation about North Korea is scarce, with details trickling out from defectors who’ve fled, journalists and aid workers who’ve visited, and experts who closely monitor Pyongyang’s activity.\n\nBut that limited intel paints a picture of an elaborate effort to build an army of hackers plucked from schools across the country, who now pose one of the world’s biggest modern cyber threats.\n\nThe first bricks were laid by earlier generations of North Korea’s ruling dynasty.\n\nIn the 1980s, having witnessed South Korea’s rapid postwar economic growth, ruler Kim Il Sung established a school for gifted students in the capital Pyongyang that taught STEM (science, technology, engineering and mathematics) and foreign languages. It was highly competitive, and students were selected through a rigorous screening process, according toa 2019 paperby Jin Shin, director of the National Strategy Institute at South Korea’sChungnam National University.\n\nThere, students had limited (and closely monitored) access to computers. Each year, the top 100 students in computer science were sent to military universities for further training, with elite members of the cohorts then sent to China or Russia to learn advanced programming and hacking. Sometimes the budding hackers went even further afield on exchange toWestern nations,including the United Kingdom in the early 2010s when relations were warmer, according to Carlsen and media reports.\n\nThese opportunities allowed students to gain valuable information about software systems used by major global corporations, and broader knowledge about finance and engineering, Shin’s report said.\n\nCarlsen,the TRM Labs investigator, compared this pipeline to East Germany’s state-sponsored sports machine in the Cold War-era, which trained children from an early age to become future Olympians.“North Korea has done the same thing with young children with mathematical ability: They identify them young, they cultivate them,” he said.\n\nUpon returning to North Korea, the very top students are recruited for the military’s notorious “Unit 121” – which carries out cyberattacks on the regime’s orders, targeting foreign banks, government institutions and critical infrastructure.\n\nIn a country still largely impoverished, this path washighly coveted. Top recruits could bring their entire family to the privileged capital and were given large apartments in upscale neighborhoods – a far cry from the grueling rural living conditions most North Koreans endure, saidJang Se-yul,a defector who studied at North Korea’s military college for computer science before fleeing to South Korea.\n\nThis infrastructure had largely been built by the time Kim Il Sung’s grandson Kim Jong Un took power in 2011. A millennial who once lived and studied in Europe and witnessed the rise of the internet firsthand, he too understands the power of cyberwarfare.\n\n“Cyberwarfare is an all-purpose sword that guarantees the North Korean People’s Armed Forces ruthless striking capability, along with nuclear weapons and missiles,”he once said, according to a 2013 briefing by South Korea’s intelligence agency.\n\nBy 2019, Kim’s cyber army had become a force to be reckoned with – comprising anywhere between 1,800 and 7,000 hackers, according to varying estimates.\n\nThe first indication of North Korea’s growing capabilities came in 2014, when a collection of hackers known as the Lazarus Group targeted Hollywood studio Sony Pictures. The hack destroyed internal systems, stole sensitive personal and commercial data, locked employees out of their computers, and leaked unreleased films and executives’ emails online.\n\nThe reasonNorth Korea went after Sony:it was preparing to release the controversialSeth Rogen and James Francocomedy “The Interview,” which depicted an assassination of Kim Jong Un.\n\nTwo years later, the same hackers were back – and this time, they were after money.\n\nThe Bangladesh Bank robbery stunned the world with its sophistication, meticulous planning and sheer scale. After gaining access to the South Asian nation’s central bank through a phishing email, hackersaimed to steal nearly a billion dollarson a holiday weekend by sending fake orders to transfer funds to accounts across Asia.\n\nBy coincidence, a key word in the fake orders triggered an alarm and halted further transactions – but not before the hackers got away with $81 million.\n\nAround that time, the US and other international bodies were upping their sanctions and trying to choke off North Korea’s illicit revenue streams; meanwhile, cryptocurrency was exploding in popularity as an alternative financial system that was harder to track and regulate.\n\nStealing cryptocurrency was a “godsend” for North Korea,said Carlsen, calling it an opportunity that “opened up for them right then when they needed it.”\n\nNow, he estimates North Korean hackers are likely behind tens of thousands, if not hundreds of thousands, of attempted cyber thefts every year. Not all of them are complex and ambitious – many go for “quick easy wins,” stealing several hundred dollars from everyday people and tech workers.\n\nIn every one of North Korea’s attacks, the common thread is human error. “It always comes back to a human that they targeted,” said Carlsen.\n\nThis is known as “social engineering” – ranging from phishing emails to deepfake phone calls and impersonations, relying on someone from within the target company to slip up and open a door for attackers.\n\nThe Binance hack involved an employee being duped into a fake job interview, and another employee accidentally downloading hidden malware, the crypto exchange saidin October. Hackers then broke into Binance’s digital wallets and removed more than $6 billion in just 20 minutes, according toTRM Labs.\n\nBut then there’s the question of how toturn cryptocurrencyinto real, hard cash that North Korea can use freely.\n\nIn their 2025 attack on crypto platformBybit,for instance, hackers stole $1.5 billion in Ethereum tokens, a type of digital asset. They then used “bridges” to convert all the crypto into Bitcoin, a different currency and platform that provides the tools needed to hide funds, and that has enough liquidity to handle the huge sums hackers are trying to move.\n\nThen comes aconvoluted laundering processwhere hackers repeatedly transfer the funds across various blockchains, and through “mixers” that further conceal the money’s origins – all to gain just a few hours of lead time ahead of investigators in pursuit.\n\nOnce they have enough lead time, they do the handoff. Hackers convert the stolen crypto to USDT – a “stablecoin” pegged to an actual currency (the US dollar, in this case) rather than having a fluctuating value. That’s then sold to illicit Chinese brokers, said Carlsen, adding that the North Koreans get “a Chinese bank deposit or a Union Pay card or physical cash that they then move in their own money laundering network.”\n\nChina banned all cryptocurrency trading and mining in 2021. But illicit crypto activities have continued, with authorities vowing to crack down on the practice. In 2025, China’s central bankwarnedthat virtual currencies and stablecoin could be used for illegal activities including money laundering and cross-border fund transfers, though it made no mention of North Korea.\n\nCNN has reached out to China’s Ministry of Commerce for comment.\n\nSimilar processes are now happening with the stolen Binance funds, with hackers usingnew laundering routesand techniques. The whole process could take several more months, according toTRM Labs.\n\nIt’s not a perfect crime: in most scenarios, between the dozens of transactions and conversions, and the funds that get frozen by government services or crypto platforms, North Korea probably only receives about 75% to 85% of what they had originally stolen, Carlsen estimates.\n\nBut for a theft as big as Bybit or Binance, that’s still a staggering sum.\n\nFor the North Korean regime, stealing cryptocurrency provides a much-needed source of revenue, and a way to evade international sanctions that have long throttled its economy.\n\nOne 2024 reportby a UN-appointed panel of experts estimates that North Korea’s cyber operations make up half of its foreign currency income. This income could be going to buy supplies like petroleum and materials for the counterfeit cigarettes North Korea often sells in China, said Carlsen.\n\nBut another major priority is funding the regime’s weapons programs. One unnamed UN member state reported that 40% of North Korea’s weapons of mass destruction are “funded by illicit cybermeans,” the report found.\n\n“North Korea has sent troops, munitions, and weapons components to Russia, all funded through the same system, which is why a crypto hack is a national security issue and not only a problem for the exchange that got hit,” Michael Barnhart, a researcher with cybersecurity firm ⁠DTEX,told Reuters.\n\nThe UN report urged countries, businesses and individuals to strengthen their cybersecurity measures, and for cryptocurrency platforms to set up “enhanced monitoring and detection mechanisms to identify possible (North Korean) transactions.”\n\nBut beyond that, experts say, there’s little that can be done to prevent these attacks, which may grow more brazen with AI likely supercharging hackers’ abilities. Earlier in November, the FBIreleased new detailsof a North Korean operation that has stolen $400 million in cryptocurrency globally in the past 18 months using deepfake impersonations and fake video meetings.\n\n“There is no (cryptocurrency) exchange larger than Binance, so I think it’ll be hard to top this,” said Carlsen. “But I thought it would be hard to top Bybit, and here we are.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/10/30/tech/binance-crypto-heist-hnk-intl",
+      "text": "Binance"
+    },
+    {
+      "url": "https://mc.yu.ac.kr/old_thesis/1601636079436500.pdf",
+      "text": "a 2019 paper"
+    },
+    {
+      "url": "https://www.koreaherald.com/article/25453",
+      "text": "Western nations,"
+    },
+    {
+      "url": "https://www.reuters.com/article/technology/in-north-korea-hackers-are-a-handpicked-pampered-elite-idUSKCN0JJ08B/",
+      "text": "Jang Se-yul,"
+    },
+    {
+      "url": "https://ccdcoe.org/uploads/2019/06/Art_08_The-All-Purpose-Sword.pdf",
+      "text": "he once said"
+    },
+    {
+      "url": "https://www.fbi.gov/news/press-releases/update-on-sony-investigation",
+      "text": "North Korea went after Sony:"
+    },
+    {
+      "url": "https://www.justice.gov/usao-cdca/pr/north-korean-regime-backed-programmer-charged-conspiracy-conduct-multiple-cyberattacks",
+      "text": "aimed to steal nearly a billion dollars"
+    },
+    {
+      "url": "https://x.com/binance/status/2117626126214504729",
+      "text": "in October"
+    },
+    {
+      "url": "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
+      "text": "TRM Labs."
+    },
+    {
+      "url": "https://www.trmlabs.com/glossary/money-laundering",
+      "text": "turn cryptocurrency"
+    },
+    {
+      "url": "https://www.cnn.com/2025/02/24/politics/north-korean-hackers-crypto-hack",
+      "text": "Bybit,"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/31/business/crypto-hacker-money-laundering",
+      "text": "convoluted laundering process"
+    },
+    {
+      "url": "https://www.reuters.com/sustainability/boards-policy-regulation/chinas-central-bank-vows-crackdown-virtual-currency-flags-stablecoin-concerns-2025-11-29/",
+      "text": "warned"
+    },
+    {
+      "url": "https://www.trmlabs.com/resources/blog/binance-hack-update-north-korea-launders-proceeds-through-self-minted-tokens-and-chained-bridges",
+      "text": "new laundering routes"
+    },
+    {
+      "url": "https://www.trmlabs.com/resources/trm-talks/inside-the-6-36b-binance-hack-with-nick-carlsen",
+      "text": "TRM Labs"
+    },
+    {
+      "url": "https://digitallibrary.un.org/record/4041323?v=pdf",
+      "text": "One 2024 report"
+    },
+    {
+      "url": "https://www.reuters.com/legal/government/north-korean-hackers-linked-crypto-thefts-among-worlds-best-experts-say-2026-10-30/",
+      "text": "told Reuters."
+    },
+    {
+      "url": "https://www.ic3.gov/CSA/2026/261112.pdf",
+      "text": "released new details"
+    }
+  ],
+  "hash": "19d874d74b19be73495f31c21c16e4a3a7608d1909fafde15e47c20fe7242a02",
+  "scraped_at": "2026-11-29T15:43:14.152942+00:00"
+}
