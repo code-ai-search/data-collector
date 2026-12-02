@@ -1,0 +1,37 @@
+{
+  "url": "https://lite.cnn.com/2026/12/01/health/ai-nonalcoholic-beer-wine-wellness",
+  "title": "Wish nonalcoholic beer was better? AI is here to help | CNN",
+  "date": "2026-12-02T03:08:04.548916+00:00",
+  "authors": [
+    "Amanda Schupak"
+  ],
+  "text": "Source: CNN\n\nMore people are drinking nonalcoholic beer, wine and mocktails these days.That’s a good thing, said Kevin Verstrepen, a professor of genetics and genomics at KU Leuven, a research university in Belgium, and VIB, the Flemish Institute for Biotechnology. The drinks themselves, however, leave something to be desired.\n\nWhen you take out the alcohol from a beverage, you don’t just lose the intoxicating effects, he explained. You also lose nuanced flavors, aromas and sensations — inimitable qualities that create what he refers to as the “alcoholic impression.”\n\nVerstrepen and his team wondered: Could you add those qualities back?\n\nUsing a combination of chemical analysis, artificial intelligence and good old-fashioned human discernment, they discovered chemical recipes to make alcohol-free drinks more … drinkable.\n\nThe results were reported Tuesday in the journalNature Communications.\n\nThe scientists in Verstrepen’s microbiology lab primarily study yeast for industrial processes, finding the best strains for brewers making beer, or to help biofuel manufacturers improve their yields.\n\nThey realized they were uniquely equipped to try to solve a relatively new problem.\n\nIn Europe and the United States, people are drinking less alcohol.A recent Gallup pollfound the percentage of US adults who say they consume alcohol has fallen to 54% — that’s the lowest since the group started tracking the trend nearly 90 years ago. Gen Z and millennials in particular arepulling back on their drinking, other research has found.\n\nThere is a growing market of nonalcoholic (sometimes called “NA”) beverages offering an alternative to traditional beer, wine and spirits, buta lot of them are disappointing.\n\n“I live in Belgium. We like our beers,” Verstrepen said. And while alcohol-free beers are becoming more popular, they are not up to snuff. “We wanted to close that gap because we want to encourage drinking more alcohol-free beer. But that also means that they need to be good.”\n\nFor this experiment, he and his team first had to go beer shopping. They collected more than 300 local and international brews — pale ales, dark stouts and nearly everything in between — from nearby stores. Then they ran samples of those beers through machines called chromatographs and other devices to detect and measure the chemical compounds in each one.\n\nFiguring out the chemistry was an important step, but they also needed to know how the beers tasted. Fortunately, the lab features a dedicated tasting room and is located on a college campus.\n\n“As you might imagine, if you put out an ad saying, ‘Hey, is anybody interested in tasting a couple hundred beers?’ there’s no shortage of volunteers,” Verstrepen said.\n\nFrom among the volunteers, the researchers selected 39 “super tasters” who could consistently perceive subtle difference between beers. They were asked to score the drinks along 50 categories of taste and aroma, such as tropical fruitiness and citrus fruitiness.\n\nOver several months, the tasters compiled thousands of tasting notes. The researchers then fed those notes, along with the chemical analyses they had done, into machine learning models to determine which chemical components contributed most to the brews’ flavor, aroma and mouthfeel.\n\nTo make zero-proof drinks, brewers, distillers and winemakers often take a standard product and remove the alcohol by evaporation. They heat the beverage, and the alcohol — which is more volatile than water — evaporates out. But along with its intoxicating effects go some of the intrinsic sensory properties of the alcohol: the slight burning sensation you feel when you swallow, for instance, and the hard-to-describe texture of the drink, called the mouthfeel.\n\nAromatic compounds get lost in the process, too. When you drink, volatile compounds in the beverage travel up through the throat and stimulate receptors in the nose, which has a strong effect on flavor. Without them, the drink just does not taste the same.\n\nThe market for NA beers is still small compared to regular beer, said Devin Peterson, CFAES Distinguished Professor in the department of food science and technology at The Ohio State University, who was not involved in the research. If you want it to grow, he said, you need to offer consumers more choice and those choices have to be more appealing.\n\n“What I think this study does well is look at flavor in a broad way, which is needed to improve” nonalcoholic beers, he said.\n\nVerstrepen’s AI analyses identified several compounds that mimic those vital qualities. In particular, the study found that adding complex sugar molecules called dextrins and glycerol, a naturally occurring alcohol that doesn’t make you drunk, can give NA beers the expected mouthfeel of regular beers.\n\nThe warming sensation can be recreated with a combination of vitamin B3 and piperine, which makes black pepper peppery.\n\nVerstrepen and his team have tweaked the formula for different styles of beer, as well as nonalcoholic gin and sparkling wine. He sees an opportunity to sell the mixtures to beverage producers to make their alcohol-free products more satisfying.\n\nHe would also like to partner with other labs to apply machine learning techniques to developing better-tasting healthy andsustainable foods, such as nondairy cheese alternatives. “I can think of vegetarian products that still don’t taste as good as they could,” he said.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/09/03/health/alcohol-impact-cancer-deaths-wellness",
+      "text": "That’s a good thing"
+    },
+    {
+      "url": "https://doi.org/10.1038/s41467-026-79234-w",
+      "text": "Nature Communications"
+    },
+    {
+      "url": "https://news.gallup.com/poll/693362/drinking-rate-new-low-alcohol-concerns-surge.aspx",
+      "text": "A recent Gallup poll"
+    },
+    {
+      "url": "https://www.cnn.com/2026/09/21/health/alcohol-use-decline-study-wellness",
+      "text": "pulling back on their drinking"
+    },
+    {
+      "url": "https://www.cnn.com/travel/nonalcoholic-drink-booze-wine-hnk-spc",
+      "text": "a lot of them are disappointing"
+    },
+    {
+      "url": "https://www.cnn.com/2025/10/02/health/planetary-health-diet-eat-lancet-wellness",
+      "text": "sustainable foods"
+    }
+  ],
+  "hash": "e00d68585f4cc5fb3356f1a8ad2008047b4ddce06564bfd63661b581335a6194",
+  "scraped_at": "2026-12-02T03:08:04.548932+00:00"
+}

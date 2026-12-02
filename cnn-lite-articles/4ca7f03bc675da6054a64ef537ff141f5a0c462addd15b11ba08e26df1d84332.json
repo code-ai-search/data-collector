@@ -1,0 +1,37 @@
+{
+  "url": "https://lite.cnn.com/2026/12/01/investing/trump-family-crypto-world-liberty",
+  "title": "Trump family’s flagship crypto firm rocked by token meltdown | CNN Business",
+  "date": "2026-12-02T03:08:15.039606+00:00",
+  "authors": [
+    "Matt Egan"
+  ],
+  "text": "Source: CNN\n\nWhen President Donald Trump was elected two years ago, he promised to usher in a golden age for crypto. Instead, the industry is in a slump — and his own family’s flagship crypto business is in turmoil.\n\nIn the span of 24 hours over the weekend, a token issued by World Liberty Financial lost more than half of its value, leaving it down 95% from its peak.\n\nThat crash came after World Liberty, launched by Trump and his three sons before the 2024 election, scrambled to sell another cryptocurrency to repay debt and avoid liquidation.\n\nWorld Liberty’s stablecoin, USD1, got caught up in the chaos. The stablecoin briefly broke the buck, falling to 94 cents before recovering. That’s not supposed to happen, because USD1 is designed to closely track the value of the US dollar.\n\nAll of this is another reminder of how quickly the vibes can shift in crypto – and how problematic that can be for tokens which, unlike a barrel of oil, a bar of gold or stock in a company that makes stuff, largely have no underlying value or use case.\n\n“These things can lose value very quickly when people are running for the exits,” said Hilary Allen, a professor at American University’s Washington College of Law. “There is nothing behind them. They can only grow in value if more people want to purchase them.”\n\nThe turmoil at World Liberty Financial comes just months after regulators appointed by Trump granted the Trump-backed firm preliminary approval to form a national trust bank, much to thedismay of ethics watchdogs and some lawmakers.\n\nIt was a big win for World Liberty because if finalized it would allow the company to safeguard and issue its stablecoin without the help of middlemen.\n\nWorld Liberty is run by co-founder and CEO Zach Witkoff, the son of Middle East special envoy and Trump friend Steve Witkoff.\n\nLike other crypto companies, World Liberty has borrowed against the value of the token it issued, WLFI.\n\nBut like any loan backed by an asset, these loans can run into trouble when the value of cryptocurrencies plunges, as WLFI has. At its lowest point over the weekend, WLFI was down 95% from its record high.\n\nThat forced World Liberty to put up money to stabilize the loan.\n\nWorld Liberty raised eyebrows over the weekend byselling about $20 million of another cryptocurrency,ether, at a loss, according to Molly White, a crypto researcher.\n\nAnother batch of ether was sold at a loss on Monday, according to White, who cited public blockchain records.\n\nWhite said the fire sales raise questions about how much actual money World Liberty has socked away in the bank.\n\n“If it has real cash somewhere, why keep dumping crypto at half of what it paid?” White wrote in a blogposton Monday.\n\nWorld Liberty did not respond to a request for comment but in aposton X, the company reiterated confidence in WLFI and framed its actions as part of wider turmoil in crypto.\n\n“These actions are not a reflection of diminished confidence in WLFI or the broader crypto market,” World Liberty said. “When markets experience a significant downturn, reducing leverage and strengthening financial positions is the prudent thing to do.”\n\nStill, White said there is a risk that World Liberty gets stuck in a negative feedback loop: The token loses value, the loan runs into trouble, forcing more action that causes the token to go down further. Rinse and repeat.\n\n“There is the threat of a death spiral,” White told CNN in an interview.\n\nTo be sure, World Liberty is not alone here.\n\nCrypto companies have often borrowed against their own tokens, in part because they don’t want to sell tokens and be accused of cashing out or bailing on their own project.\n\nBut we’ve seen how this movie can end badly.\n\nWhite sees a “fairly apt” comparison between World Liberty borrowing against WLFI and FTX, the crypto venture run by Sam Bankman-Fried.\n\nFTX’s sister trading firm Alameda borrowed against the value of FTT, FTX’s token. But when FTT imploded in late 2022, it took down Bankman-Fried’s crypto empire.\n\n“This is a very fragile business activity,” said White. “This could be the beginning of a death spiral – or a one-time dip.”\n\nAllen, the American University professor, said deleveraging spirals are a common feature of all “financial panics.”\n\nBut Allen noted this can be magnified because of the nature of cryptocurrencies, which have few legitimate use cases and often swing in value based on sentiment alone.\n\n“These things are Ponzi schemes. They can only gain value by drawing more and more people into the market,” Allen said.\n\nJohn Reed Stark, the former chief of the Securities and Exchange Commission’s Office of Internet Enforcement, told CNN he’s frustrated by the hands-off approach taken by the SEC under Paul Atkins, the Trump-nominated chairman.\n\n“The SEC’s response to all of it: No statement. No investor alert. No sign of an inquiry. The radio silence is deafening,” he said. “They are leaving people out to dry.”\n\nThe SEC declined to comment.\n\nWhile crypto investors who bought World Liberty’s token at its peak are facing steep losses, the Trump family has been able to make money off the venture despite the recent turmoil.\n\nDisclosure forms indicate Trump and his affiliated entities earned more than $526 million from the sale of tokens tied to World Liberty last year alone. That’s in addition to $263 million from the sale of equity in World Liberty to agroup of investors led by a royal from the United Arab Emirates, The Wall Street Journalreported.\n\n“The Trumps are kind of fine here,” White said.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/08/17/investing/trump-crypto-bank-world-liberty",
+      "text": "dismay of ethics watchdogs and some lawmakers"
+    },
+    {
+      "url": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+      "text": "selling about $20 million of another cryptocurrency,"
+    },
+    {
+      "url": "https://www.mollywhite.net/micro/entry/202611301337",
+      "text": "post"
+    },
+    {
+      "url": "https://x.com/worldlibertyfi/status/2126770483752325494?s=20",
+      "text": "post"
+    },
+    {
+      "url": "https://www.cnn.com/2026/02/01/politics/trump-family-crypto-world-liberty-financial-uae",
+      "text": "group of investors led by a royal from the United Arab Emirates"
+    },
+    {
+      "url": "https://www.wsj.com/finance/trump-investments-presidency-4ca88728?mod=article_inline",
+      "text": "reported"
+    }
+  ],
+  "hash": "4ca7f03bc675da6054a64ef537ff141f5a0c462addd15b11ba08e26df1d84332",
+  "scraped_at": "2026-12-02T03:08:15.039620+00:00"
+}
