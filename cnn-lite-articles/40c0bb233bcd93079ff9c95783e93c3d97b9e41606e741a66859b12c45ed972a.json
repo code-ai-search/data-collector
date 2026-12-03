@@ -1,0 +1,29 @@
+{
+  "url": "https://lite.cnn.com/2026/12/01/politics/kalshi-ordered-temporarily-block-new-york-users-under-21",
+  "title": "Judge orders Kalshi to temporarily block users in New York under 21 from betting on sports events | CNN Politics",
+  "date": "2026-12-03T07:53:58.898718+00:00",
+  "authors": [
+    "Kara Scannell"
+  ],
+  "text": "Source: CNN\n\nA state judge on TuesdayblockedKalshi from allowing anyone in New York under the age of 21 from betting on sports on its prediction market platform until the case is decided next year.\n\nThe ruling comes after a hearinglast weekwhen New York state Judge Melissa Crane denied the New York attorney general’s emergency request to shut down Kalshi nationwide but expressed her concern about users younger than 21 years old.\n\nCrane instructed Kalshi and the New York attorney general’s office to work out a compromise, but said since they could not reach an agreement on the breadth of the limitations, she came up with one.\n\n“The primary area of disagreement concerns contracts between users who are not located within the State of New York,” Crane wrote.\n\n“Accordingly, the court will enjoin Kalshi from offering any ‘sports-related events contracts’ on its platform to users under the age of 21, up to the point at which the parties’ views diverge. This means the order applies only: (1) to users who are located in New York and (2) on a prospective basis only,” the judge wrote.\n\nKalshi allows users older than 18 years old to place trades on its platform. Gambling in New York is legal at the age of 21 years old.\n\nThe New York attorney general sued Kalshi earlier this year claiming it is operating an illegal gambling platform by failing to obtain a state gambling license, not paying taxes and allowing users below the legal betting age to participate. The state sought a temporary restraining order to shut down Kalshi from offering bets within or from New York.\n\nKalshi argued that would effectively shut down its business, which is based in New York.\n\nThe judge scheduled oral arguments on the issue for January. The judge said this is not her final order.\n\n“This order is without prejudice to the AG seeking more expansive relief and without waiver of Kalshi’s anticipated argument that it is not engaged in unlicensed gambling,” the judge wrote.\n\nTuesday night, Yaakov Roth, general counsel for Kalshi, said, “To be clear, current federal law permits anyone age 18+ to trade securities and derivatives. But we recognize there is an ongoing jurisdictional dispute, and want to work with New York — and other State AGs — on reasonable interim measures until that dispute is settled. And if Congress or the CFTC wants to consider a higher age limit for certain types of derivatives, we stand ready to engage.”\n\nNew York Attorney General Letitia James said in a statement Tuesday night, “My office and @GovKathyHochul secured a court order banning @Kalshi from offering sports bets to anyone under 21 in New York as our lawsuit continues. Kalshi can’t ignore the law just by calling its illegal gambling operation a prediction market.”\n\nThe order relates to prospective traders so it does not appear to disrupt outstanding trades from users between the ages of 18 and 21.\n\nLast Tuesday, the New York City Councilreleased a preliminary reportthat found more than 10% of Kalshi users in New York City are between the ages of 18 and 20. As of November 1, there are approximately 51,000 accounts associated with users between the ages of 18-20 out of a total of 484,000 individual Kalshi accounts, according to the report.\n\nThe age group traded less than other individual accounts but lost more money, the report concluded.\n\nUsers between 18 and 20 years old suffered approximately $8.9 million in net trading losses compared with $52.5 million incurred by all individual users over the same eight-month period, the report said. They traded an average of 1.3 million contracts per day from November 2025 to November 2026 compared to 30 million daily trades from uses over 21 years old.\n\nKalshi disputed the characterization of the report, saying in a statement, “The NYCC leaves out context, which makes this snapshot of data misleading.”\n\nIt said more than 90% of its users are over 21 years old and the average monthly loss for the 18–to-20-year-old age group is $17.40.\n\nIn September, Kalshiplaced limitson users younger than 21 years old, setting a default $2500 monthly deposit cap on those accounts.\n\nCNN has a partnership with Kalshi and uses its data to cover major events. CNN employees aren’t permitted to trade on prediction platforms.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://iapps.courts.state.ny.us/fbem/DocumentDisplayServlet?documentId=vnpQTXks6DITu69c68F34A==&system=prod",
+      "text": "blocked"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/23/politics/judge-kalshi-limiting-bets-under-21",
+      "text": "last week"
+    },
+    {
+      "url": "https://council.nyc.gov/press/2026/11/24/3369/",
+      "text": "released a preliminary report"
+    },
+    {
+      "url": "https://news.kalshi.com/p/kalshi-expands-protections-for-18-to-20-year-old-traders",
+      "text": "placed limits"
+    }
+  ],
+  "hash": "40c0bb233bcd93079ff9c95783e93c3d97b9e41606e741a66859b12c45ed972a",
+  "scraped_at": "2026-12-03T07:53:58.898731+00:00"
+}
