@@ -1,0 +1,27 @@
+{
+  "url": "https://lite.cnn.com/politics/house-races-midterms-votes-vis",
+  "title": "Tracking House races for 2026 midterms | CNN Politics",
+  "date": "2026-12-05T15:49:51.332510+00:00",
+  "authors": [
+    "Curt Merrill",
+    "Shikha Subramaniam",
+    "Emilie Plesset"
+  ],
+  "text": "Source: CNN\n\nDemocrats havewon control of the House, but the strength of their majority is still being determined as a couple races remain unresolved.\n\nLouisiana’s5th Districtand6th Districtwill be decided in the state’s December 12 runoff.\n\nBelow are the last House races where CNN has projected a winner.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/11/04/politics/live-news/midterm-election-congress",
+      "text": "won control of the House"
+    },
+    {
+      "url": "https://www.cnn.com/election/2026?admin1=22&admin2=2205&election-data-id=2026-HG&election-painting-mode=projection-with-lead&filter-key-races=false&filter-flipped=false&filter-remaining=false",
+      "text": "5th District"
+    },
+    {
+      "url": "https://www.cnn.com/election/2026?admin1=22&admin2=2206&election-data-id=2026-HG&election-painting-mode=projection-with-lead&filter-key-races=false&filter-flipped=false&filter-remaining=false",
+      "text": "6th District"
+    }
+  ],
+  "hash": "a5c680c07e52514d1cbe86c0ddb3c6a4a9aea756d6ea795295c6cb676d2026eb",
+  "scraped_at": "2026-12-05T15:49:51.332517+00:00"
+}
