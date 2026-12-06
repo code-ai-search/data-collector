@@ -1,0 +1,62 @@
+{
+  "url": "https://lite.cnn.com/2026/12/04/politics/nvidia-chips-blacklisted-chinese-ai-firm",
+  "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say | CNN Politics",
+  "date": "2026-12-06T15:50:49.996520+00:00",
+  "authors": [
+    "Sean Lyngaas",
+    "Yong Xiong"
+  ],
+  "text": "Source: CNN\n\nA Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily onNvidia chips, according to new research shared exclusively with CNN.\n\nThe findings raise further questions about Nvidia’s export-control practices following atorrid week on Capitol Hillfor the company’s CEOJensen Huang.\n\nThe blacklisted firm, Zhipu, has played a key role in China’s AI boom but is also increasingly under scrutiny from US officials for allegedly contributing to China’s hacking capabilities. An investigationpublishedlast month by a China-focused committee in the US House of Representatives found that personnel associated with the Chinese military hacking unit have visited Zhipu’s Beijing headquarters on multiple occasions.\n\nZhipu’s AI model is one of multiple models that are part of a hacking tool that, US officials suspect, has been used in spate of recent cyberattacks on federal agencies,including the CIA.\n\nThe new research, from intelligence firm Tesari, drew on Chinese business records to identify an extensive relationship between Zhipu and a Chinese cloud computing firm called Capital Online, which lists Nvidia as the supplier of the majority of its computing chips. Capital Online has built a data center with the parent firm of AN-Link, another Chinese computing firm that Nvidia lists as a partner on its website.\n\nCNN has requested comment from all three Chinese firms.\n\nIn theprospectusfor its initial public offering in Hong Kong in December 2025, Zhipu said it has not bought any Nvidia chips that are subject to US export controls since August 2023.\n\nThe research suggests that the true impact — and potential damage to US interests — of Nvidia chips ending up in the hands of Chinese-state linked entities is still being measured.\n\nNvidia did not respond to multiple requests for comment.\n\nNvidia, a linchpin of the US artificial intelligence boom, has been engulfed in scandal since news broke last month of Huang’s multiple extramarital affairs, including one with a former data-center executive whom some US officials suspect of having ties to Chinese intelligence.\n\nAt a grueling Senate hearing on Thursday, Huang acknowledged it took Nvidia “a couple of years” to realize it needs to fully comply with export control laws. He also said he believes computers withNvidia chips are being smuggled, but denied that the company itself had violated export control laws.\n\nThe US Commerce Department last yearaddedZhipu and its subsidiaries to its so-called “entity list,” barring the company from buying advanced US chips or other technology without a US government-issued license. Zhipu has criticized the Commerce ban,sayingit wasn’t grounded in facts.\n\nUS cybersecurity officials are on edge after a series of recent hacks of government networks using open-source hacking tools that use AI models. One of those hacking tools, dubbed Artex, is suspected of being used in the hack of an unclassified network used by the CIA and other intelligence agencies. A public advisory from the FBIlistsZhipu’s AI model as being one of several used by the Artex framework.\n\nZhipu is also one of several Chinese AI firms that US federal agenciesaccusedin September of committing “industrial-scale” theft of American AI firms’ trade secrets. Anthropic hasaccusedZhipu of ripping off its Claude model.\n\n“I don’t see a legal pathway for someone like Zhipu to either use or hold American technology like the [Nvidia chips] that we’re talking about,” Brian Andersen, Tesari’s chief intelligence officer, told CNN.\n\nCNN was able to corroborate Tesari’s findings through its own review of Chinese business records and media reports. Houston-based Tesari conducts investigations on behalf of commercial and US government clients.\n\nThe research “underscores why Congress must urgently pass export controls to protect our national security and extend our lead over China in the AI race,” Rep. John Moolenaar, a Michigan Republican who chairs the China committee, told CNN. “The CCP [Chinese Communist Party] should never be able to acquire our nation’s best technologies and use them against us.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/12/04/politics/live-news/trump-jensen-huang-testimony-fallout",
+      "text": "Nvidia chips"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/03/politics/jensen-huang-hearing-takeaways",
+      "text": "torrid week on Capitol Hill"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
+      "text": "Jensen Huang"
+    },
+    {
+      "url": "https://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
+      "text": "published"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/24/politics/cia-odni-hack-unclassified-information",
+      "text": "including the CIA"
+    },
+    {
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2025/1230/2025123000017.pdf",
+      "text": "prospectus"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony?t=1796313571548&post-id=cmx7pgms100003b6v1y7lpfil",
+      "text": "Nvidia chips are being smuggled"
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2025/01/16/2025-00704/addition-of-entities-to-and-revision-of-entry-on-the-entity-list",
+      "text": "added"
+    },
+    {
+      "url": "https://www.reuters.com/technology/artificial-intelligence/chinese-ai-related-firm-zhipu-says-strongly-opposes-inclusion-us-export-control-2025-01-16/",
+      "text": "saying"
+    },
+    {
+      "url": "https://www.ic3.gov/csa/2026/261113.pdf",
+      "text": "lists"
+    },
+    {
+      "url": "https://www.cnn.com/2026/09/08/politics/us-accuses-china-of-stealing-ai-technology",
+      "text": "accused"
+    },
+    {
+      "url": "https://www.anthropic.com/threat-intelligence-report-september-2026#illicit-distillation-sep-26",
+      "text": "accused"
+    }
+  ],
+  "hash": "6fed1bae025e5caefbf70e6f183a803484e3c603c0b87bfb26eb23cdb0781f97",
+  "scraped_at": "2026-12-06T15:50:49.996536+00:00"
+}

@@ -1,0 +1,45 @@
+{
+  "url": "https://lite.cnn.com/2026/12/03/business/quantum-ai-security",
+  "title": "Don’t panic, but this is not a drill: AI is upending everything we knew about data security | CNN Business",
+  "date": "2026-12-06T15:52:13.033374+00:00",
+  "authors": [
+    "David Goldman"
+  ],
+  "text": "Source: CNN\n\nYour passwords, bank account information, computer files and sensitive communications are secure for now.\n\nBut theNational Security Agency’s stark warningthis week should serve as a wake-up call: Rapid advancements in frontier AI models threaten to break today’s cryptography, the complex math problems used to protect all the information we hold most dear.\n\nMore robust cryptography exists. But the world’s businesses, financial institutions, government agencies and critical infrastructure overseers are broadly behind updating their systems with those more resilient security tools.\n\nThat’s not the only problem. AI’s jaw-dropping ability to solve some of history’s most challenging math problems poses a novel security threat, even to the institutions with the most advanced cryptography tools. AI is already finding vulnerabilities in those more sophisticated systems and may be able to break that stronger cryptography much sooner than expected.\n\nThe threat is serious and should not be taken lightly, according to the NSA’s warning. NSA did not share the specific threat that an AI company presented to the government. An industry professional briefed in advance of the Wednesday memo told CNN that an AI model discovered a theoretical method of breaking cryptography that’s in wide use today. The AI model wasn’t able to break the encryption yet, but the revelation proves it’s getting closer to achieving that.\n\nThe good news, for now, is that the threat is not imminent, according to the government and security researchers.\n\nThe bad news is no one can define what “imminent” means.\n\n“I wouldn’t panic but I wouldn’t ignore it,” said Stuart Madnick, an IT security professor at MIT. “I can’t predict if it’s a week or a year away. But we have to pay attention to how fast things are moving.”\n\nAt the moment, we appear far away from a bad actor getting their hands on the skeleton key to the internet.\n\n“For consumers, this is not a warning that their encrypted messages, banking sessions or passwords will suddenly become readable tomorrow,” said Daniel dos Santos, vice president of research at cybersecurity company Forescout. “The NSA has not described an immediate, widespread collapse of modern encryption.”\n\nBut AI is upending everything we thought we knew about data security.\n\nAs recently as a few months ago, security researchers soundedthe alarm bells aboutQ-day, a moment in time when quantum computers would be able to crack today’s common cryptography tools, including RSA and elliptical cryptography. Although quantum computers are expensive, impractical and aren’t yet commercially available, their rapid pace of development fueled those security industry warnings, urging IT departments to upgrade their systems with post-quantum cryptography.\n\nPost-quantum cryptography is, in essence, just a tougher math problem that a quantum computer couldn’t feasibly break. To crack it, a quantum computer would need more resources than are available in the Milky Way galaxy, according toresearchers at Cloudflare, an internet stability company.\n\nWith Q-day supposedly somewhere off in the future (end of the decade-ish), and the cost to implement post-quantum cryptography measured in the tens or even hundreds of millions of dollars for large-scale corporations, the upgrades have lagged far behind schedule. Few organizations are on pace to fully upgrade their systems with post-quantum cryptography by the end of the decade.\n\nQ-day was the worry. Now it’s AI-day. Unlike the brute-force trial-and-error methods of a quantum computer, AI is taking much of the guesswork out of safe-breaking by solving increasingly complex math problems.\n\nAI has grown increasingly adept at discovering vulnerabilities and potential exploits of security holes in the programs underpinning the internet. This summer, security researchers pointed an OpenAI model at a vulnerability in PHP, a programming language used by 70% of the world’s websites. The flaw was known for two decades. The AI model was able tofind an exploit in just two days.\n\nImportantly, even if AI discovers a way to break in, those can be some seriously tricky vulnerabilities to take advantage of. A discovered bug may be able to be patched. And even an unpatched system doesn’t necessarily translate into all data instantaneously stolen.\n\nIf AI is able to crack the outdated cryptography models that are in wide use, the good news is post-quantum cryptography could prove a harder nut to crack.\n\nOnly about half of organizations have adopted or have plans to install more advanced cryptography, according to anOctober PwC report.\n\nNone of the 24 agencies under the jurisdiction of the US Government Accountability Office have upgraded their systems to post-quantum cryptography. Just one agency was on pace to achieve the government’s 2030 target.\n\nSome companies you’d think would be far along with advanced cryptography have publicly warned that they might not be fully updated before a bad actor could take advantage of a weakness in today’s cryptographic tools.\n\nJPMorgan, for example, warned in its annual report this spring that it has invested significantly in quantum-resistant encryption, but the transition may not be completed before a threat becomes operational. JPMorgan has an in-househead of quantum computing, who leads a team that researches quantum solutions. But the company warned that its interconnectedness with other businesses’ systems may also pose a threat to the data the financial institution is working to protect. The company did not respond to a request for comment.\n\nCiti issued astark warningthis year about the threat of broken cryptography, noting that the total indirect financial risk to a single quantum attack on one of America’s top five banks could be as high as $3.3 trillion – a tenth of America’s gross domestic product.\n\nBut the world’s most sensitive systems remain reasonably safe at the moment,Forescout’s dos Santos said. There’s no universal, immediately exploitable break in modern cryptography.\n\nAnd even if post-quantum tools aren’t yet widely deployed, companies likeCloudflare, offer a bubble of at least partial protection for organizations that haven’t yet upgraded its systems. Cloudflare, which prevents denial-of-service attacks, recently noted that 73% of human traffic to its systems is post-quantum encrypted.\n\nStill, post-quantum cryptography may not be the ultimate solution. Anthropic this week announced a theoretical vulnerability in more advanced cryptography. That means some day in the future, we could be going through all of this again with even more sophisticated security systems.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
+      "text": "National Security Agency’s stark warning"
+    },
+    {
+      "url": "https://www.cnn.com/2026/05/17/science/quantum-computing-cybersecurity-q-day",
+      "text": "Q-day"
+    },
+    {
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "text": "researchers at Cloudflare"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/23/tech/ai-cybersecurity-php2shell-explained",
+      "text": "find an exploit in just two days"
+    },
+    {
+      "url": "https://www.pwc.com/gr/en/technology/cybersecurity-digital-trust/global-digital-trust-insights-2027.html",
+      "text": "October PwC report"
+    },
+    {
+      "url": "https://www.jpmorganchase.com/about/technology/research/applied-research",
+      "text": "head of quantum computing"
+    },
+    {
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Citi_Institute_Quantum_Threat.pdf",
+      "text": "stark warning"
+    },
+    {
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "text": "Cloudflare"
+    }
+  ],
+  "hash": "4214968460e61dc961ecce2ef424e274313c5870883c9c88337e0ee648f30a55",
+  "scraped_at": "2026-12-06T15:52:13.033388+00:00"
+}
