@@ -1,0 +1,27 @@
+{
+  "url": "https://lite.cnn.com/2026/12/10/politics/kash-patel-fbi-hack-raskin-letter",
+  "title": "Patel told FBI employees not to document hack investigation, Democrat charges | CNN Politics",
+  "date": "2026-12-11T23:47:49.150463+00:00",
+  "authors": [
+    "Holmes Lybrand",
+    "Evan Perez",
+    "Annie Grayer"
+  ],
+  "text": "Source: CNN\n\nFBI Director Kash Patel ordered employees to not discuss in writing the investigation into a recentcyber hack of the FBI’s national crime database, according to the incoming top House Judiciary Committee Democrat, who is demanding Patel testify before Congress.\n\nRep. Jamie Raskin, in aletter to Patel,accused the FBI director of seemingly “trying to cover up this gross cybersecurity failure” by ordering FBI employees “not to put anything in writing about the investigation” into the breach of the National Crime Information Center.\n\nPeople familiar with the investigation separately told CNN that the director’s instruction, which came as he prepared to appear on Fox News, hampered the bureau’s initial response to the breach, in which hackers exfiltrated large volumes of data from systems used by law enforcement nationwide, by removing its standard mode of coordination.\n\nThe intrusion into the National Crime Information Center (NCIC), first reported by CNN, followed another major hack months earliertargeting the bureau’s recruitment websitecausing “the personal information of at least 100,000 people” being compromised, Raskin wrote, based on FBI congressional briefings. “The total number will likely be significantly higher,” according to Raskin’s letter.\n\nCNN has asked the FBI for comment on Raskin’s allegations.\n\nThe FBI’s NCIC database, which hackers gained access to, is largely used by law enforcement across the US to share information on warrants and background checks.\n\n“Your instruction not to document the hack, if followed, would only serve to undermine the FBI’s incident response,” Raskin wrote, “which should require reconstructing how the attackers accessed vulnerable systems and sharing detailed written analyses, logs, and findings across response teams.”\n\nRaskin also alleged that his investigation reveals Patel “limited the FBI’s disclosures to law enforcement entities affected by the hack, including state and local agencies and US Attorneys’ Offices.”\n\nIn preparation for Democrats taking control of the House next month, Raskin has sent a number of preservation letters to agencies and federal employees he wants to get information from. The lawmaker’s letter to Patel, however, demands the director appear before Congress “before the end of the year,” marking Raskin’s view of the urgency of the issue at hand.\n\nThe White House has made clear that it does not take any oversight requests from Democrats seriously while they are still in the minority, making it unlikely Raskin will see a response to his demand.\n\nPatel is set to face significant scrutiny over his time as director when democrats take control of both chambers of Congress, including his decisions to fire scores of FBI employees assigned to cases related to then-candidate Donald Trump and his allies, as well has his redirection of FBI resources to assist in the administration’s immigration crackdown.\n\nIn his letter, Raskin said his investigation also revealed that hackers gained access to the data from the FBI jobs site by exposing a software vulnerability that federal agencies were instructed to fix in June, months before the hack. “Many FBI employees reportedly learned of the breach from the news rather than from Bureau leadership,” Raskin added.\n\nIn November, when he failed to appear before Congress for a hearing to discuss worldwide threats to the US, Republican Chairman of the Homeland Security Committee Andrew Garbarino opened the hearing by saying he was “disappointed” in Patel’s lack of attendance.\n\nGarbarino said Patel’s refusal to testify marked a “significant departure from well-established committee precedent.”\n\nThe FBI’s cybersecurity response capabilities have been diminished in the last two years, current and former officials have told CNN, in part by Patel pushing out some of the senior officials overseeing the information technology operations and experts overseeing the FBI’s handling of a major Chinese hack of US telecommunications networks.\n\nCNN’s Sean Lyngaas contributed to this report.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/11/20/politics/fbi-hacked-again-target-crime-database",
+      "text": "cyber hack of the FBI’s national crime database"
+    },
+    {
+      "url": "https://s3.documentcloud.org/documents/28976743/raskin-letter-saying-patel-told-fbi-employees-not-to-document-hack-investigation.pdf",
+      "text": "letter to Patel"
+    },
+    {
+      "url": "https://www.cnn.com/2026/09/22/politics/fbi-investigating-stolen-agents-data-hackers",
+      "text": "targeting the bureau’s recruitment website"
+    }
+  ],
+  "hash": "40c135e6166e6e1fe90ec7418589660cfa082494f57f620f452145d83f78567a",
+  "scraped_at": "2026-12-11T23:47:49.150479+00:00"
+}

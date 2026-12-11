@@ -1,0 +1,41 @@
+{
+  "url": "https://lite.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
+  "title": "Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement with SEC | CNN Business",
+  "date": "2026-12-11T23:48:08.121247+00:00",
+  "authors": [
+    "John Towfighi"
+  ],
+  "text": "Source: CNN\n\nNvidia said Wednesday that it reduced CEO Jensen Huang’s annual salary to $1 and filed its latest quarterly financial statement, which wasdelayed five days.\n\nThe quarterly financial statement, known as a 10-Q, includes details on a company’s income, assets and liabilities as well as risks that investors should be aware of. Nvidia’s 10-Q is under the spotlight asthe scandal around Huangcontinues to engulf the company. The company initiallydelayedthe filing Friday, as it reviewed “material weakness” in internal controls over personal relationships and the impact on its financial reporting, as well as re-evaluated “certain shipments” to Taiwan for compliance with US laws.\n\nIn a separate filing, Nvidia said Huang forfeited unvested stock awards worth $189 million when he resigned as CEO, and upon his return, his annual salary was cut to $1. Huang agreed not to receive further equity awards through the next fiscal year which ends in January 2028, according to the filing. Huang’s net worth as of Wednesday was $111 billion, according to the Bloomberg Billionaires Index.\n\nThe submission of the 10-Q on Wednesday easedinvestors’ nervesover the delay. Nvidia shares rose more than 2% in after-hours trading.\n\nBut Nvidia’s 10-Q was riddled with both current and future potential landmines for investors.\n\nThe company acknowledged a slew of investor lawsuits that variously accuse it and its board of breaching fiduciary duty, or failing to act with investors’ best interests in mind. Those accusations stem from Huang’s relationships with both Nvidia’s employees and with Alice Huang, the former CEO of Nvidia customerMegaspeed, who some US officials fear may have been a potential Chinese intelligence asset.\n\nHuang and Nvidia’s general counsel, Tim Teter, were grilled by lawmakers on Capitol Hill last week over the company’s sales to Megaspeed, and whether Huang was aware of Nvidia’s semiconductor chips falling into the hands of blacklisted companies or entities linked to China.\n\nNvidia also disclosed in its 10-Q that it is reviewing shipments it made to a customer in Taiwan “to ensure compliance with U.S. export rules and regulations,” though it did not name the customer.\n\n“We believe potential fines and penalties related to this export control compliance matter are reasonably possible and could be material,” Nvidia added.\n\nNvidia’s revenue from Taiwan hit $30.3 billion for the three months ending October 25, accounting for roughly 26% of the company’s revenue in that time period, according to SEC filings.\n\nThe company also confirmed that the SEC, Justice Department, Commerce Department and “multiple state authorities” are investigating matters related the company.\n\nAny “unfavorable” outcomes in lawsuits or probes could have a “material adverse impact” on the company’s operating results and finances, Nvidia wrote in the filing.\n\nIt’s rare for a company the size of Nvidia to delay its its 10-Q. The last time Nvidia filed to extend the submission window for its 10-Q was two decades ago, according to SEC filings.\n\n“Nvidia finally filing its 10-Q removes a significant near-term overhang, but it does not put the underlying concerns to bed,” said Ken Mahoney, president and CEO at Mahoney Asset Management.\n\n“None of this indicates accounting irregularities at the moment, but investors are reasonably going to continue scrutinizing Nvidia’s financial relationships, revenue sustainability and role in financing the AI ecosystem,” Mahoney said.\n\nNvidia in its 10-Q said that challenges are “elevated” for companies that are using debt to try and grow, and specifically mentioned that neocloud companies may continue to experience “delays or changes” in plans to raise capital and complete data center projects on schedule.\n\nNeoclouds are AI infrastructure companies that rent out compute power. Shares of CoreWeave, a neocloud backed by Nvidia, have dropped more than 50% over the past three months while itsborrowing costs have surged.\n\nNvidia’s mention of neoclouds puts a spotlight on the health of the tech boom, the chip giant’s role as thecentral bank of AIand the web of vendor financing that has come to define the data center buildout.\n\nNvidia shares fell five days in a row before Wednesday, and have erased much of their gains since Huang was reinstated as CEO on November 23. Shares are down 45% since a peak in early October.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
+      "text": "delayed five days."
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/08/business/nvidia-investigation-ceo-jensen-huang",
+      "text": "the scandal around Huang"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/04/tech/nvidia-investigates-jensen-huang-delays-report",
+      "text": "delayed"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/08/investing/stocks-fed-pressure",
+      "text": "investors’ nerves"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment",
+      "text": "Megaspeed"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/20/investing/ai-debt-coreweave-tech-stocks",
+      "text": "borrowing costs have surged"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/24/investing/nvidia-jensen-huang-ai-financing-boom",
+      "text": "central bank of AI"
+    }
+  ],
+  "hash": "2e05a65f008699b378a40b2e7574bbf3644f2b1df0aca8b63da42ea80deb01af",
+  "scraped_at": "2026-12-11T23:48:08.121261+00:00"
+}

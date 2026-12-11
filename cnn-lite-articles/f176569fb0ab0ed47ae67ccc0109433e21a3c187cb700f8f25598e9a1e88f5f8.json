@@ -1,0 +1,30 @@
+{
+  "url": "https://lite.cnn.com/2026/12/11/markets/stocks-selloff-asia-ai-fears",
+  "title": "Wall Street wraps up turbulent week as interest rates and AI nerves roil markets | CNN Business",
+  "date": "2026-12-11T23:45:36.661121+00:00",
+  "authors": [
+    "Anna Cooban",
+    "John Towfighi"
+  ],
+  "text": "Source: CNN\n\nWall Street ended a volatile week on a quiet note, with major US indexes closing mixed on Friday — but only after global markets were rattled by concerns about interest rates and the AI data center buildout.\n\nA sell-off in tech stocks initially extended globally Friday amid growing concerns that the Federal Reserve could derail the AI bonanza that has powered the bull market of recent years.\n\nMajor stock indexes in Asia fell sharply,following a sell-off in the USon Thursday that sent the Dow tumbling nearly 1,600 points. South Korea’s Kospi index – dominated by memory chip makers SK Hynix and Samsung – tumbled 5.4%, while Japan’s Nikkei 225 lost 3.8%. Europe’s benchmark Stoxx 600 fell less than 1%.\n\nSome US stocks then bounced back on Friday, stabilizing after the sell-off in Asia. The tech-focused Nasdaq Composite led the gains, rising 1.1%. The S&P 500 gained 0.3%. Still, the Dow closed lower by 0.3%.\n\nThe rebound on Friday came after the Nasdaq and S&P 500 posted their worst days in almost three weeks on Thursday, and the Dow five weeks, as traders fretted that higher US interest rates could make financing the AI buildout more expensive and threaten the sustainability of the boom.\n\nDespite the gains Friday, the Nasdaq and S&P 500 still finished the week lower by 2.5% and 3.2%, respectively. The Dow lost 3.5% across the week.\n\nThe US central bankraised interest ratesWednesday and indicated further hikes in 2027 to help tame stubborn levels of inflation. Higher borrowing costs are fueling concerns about the robustness of the AI investment frenzy, much of which is financed by debt.\n\nNvidia — the roughly $3 trillion company at the center of the boom, providing the specialized chips that power its customers’ AI models — has beenrocked by scandalinvolving its CEO Jensen Huang.\n\nShares of the chip giant tumbled 5.5% Thursday to effectively erase all gains since Huang was reinstated as CEO. The stock rebounded Friday, rising 1.5%, but still finished the week down 8.2%.\n\nNvidia’s 10-Q filing to the Securities and Exchange Commission late Wednesday stoked anxiety among traders as it exposed a series ofpotential landminesfor the company, including financing issues related to some of its neocloud company partners. Neoclouds are companies that rent out AI chips and computing power to other AI firms.\n\nNvidia acknowledged that challenges for neoclouds are “elevated” and companies may face “delays or changes” in the ability to secure financing and complete projects. Shares of neocloud companies Nebius and CoreWeave fell 9.9% and 6.4%, respectively, on Thursday.\n\nWhile many tech stocks rebounded Friday, the neoclouds continued to struggle. CoreWeave and Nebius fell 7.2% and 6.6%, respectively, on Friday. CoreWeave is down almost 80% since its all-time high in June 2025, while Nebius is down 70% since its peak in June this year.\n\nNscale — an Nvidia-backed neocloud firm — also said Wednesday that it would pause construction on a data center project in West Virginia while it tries to address “project financing.”\n\n“We see Neoclouds as the weakest link in the AI chain, mostly due to financing and leverage concerns,” Mohit Kumar, chief European economist at Jefferies, said in a Friday note.\n\n“Our view is that we would see 5-10% of the companies going bust in 2027,” he added.\n\nKumar noted that larger tech firms would likely acquire some of these neoclouds, but the tumult would “still create significant volatility for the markets.”\n\nOther riskier assets also retreated Friday, including bitcoin, which traded below $47,000, according to CoinDesk data. The cryptocurrency has lost more than half of its value since its high of nearly $97,000 earlier this year.\n\nThis story has been updated with additional content.\n\nCNN’s Hanna Ziady contributed reporting.\n\nCNN’s Hanna Ziady contributed reporting.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
+      "text": "following a sell-off in the US"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/business/live-news/federal-reserve-interest-rate-december",
+      "text": "raised interest rates"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/03/business/china-us-ai-race-jensen-huang-nvidia",
+      "text": "rocked by scandal"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
+      "text": "potential landmines"
+    }
+  ],
+  "hash": "f176569fb0ab0ed47ae67ccc0109433e21a3c187cb700f8f25598e9a1e88f5f8",
+  "scraped_at": "2026-12-11T23:45:36.661136+00:00"
+}

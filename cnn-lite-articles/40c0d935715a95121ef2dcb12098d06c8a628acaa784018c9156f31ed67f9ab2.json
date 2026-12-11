@@ -1,0 +1,38 @@
+{
+  "url": "https://lite.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality",
+  "title": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries | CNN Business",
+  "date": "2026-12-11T23:46:34.395459+00:00",
+  "authors": [
+    "John Towfighi",
+    "Matt Egan"
+  ],
+  "text": "Source: CNN\n\nWall Street’s major indexes tumbled Thursday, with the Dow dropping by almost 1,600 points, after expectations for more interest rate hikes and concerns about the AI data center buildout unsettled investors.\n\nThe S&P 500 fell 2.9% and the tech-focused Nasdaq sank 3%, each posting their worst day innearly three weeks. The Dow tumbled 1,587 points, or 3.1%, for its worst day infive weeks.\n\nThe moves came after Nscale, an Nvidia-backed AI infrastructure company, said it would pause construction on a data center project in West Virginia. Meanwhile, new inflation data bolstered traders’ bets on further rate hikes from the Federal Reserve.\n\nInvestors are already grappling with concerns about the sustainability of the AI buildout. The prospect of higher-for-longer interest rates, which can make borrowing more expensive for AI startups and neoclouds, is starting to sink in.\n\n“The market is worrying that the Fed is actually going to raise rates multiple times next year,” said Michael Lebowitz, portfolio manager at RIA Advisors.\n\nOn Wednesday, the Federal Reserveannounced a quarter-point rate hike, as expected, in its mission to rein in inflation that has remained above the central bank’s 2% target for almost six years. The Fed’s latest economic outlook showed a median expectation for two more hikes next year — a starker forecast than traders had anticipated.\n\nThe latest inflation report released Thursday by the Bureau of Labor Statistics also offered little reassurance for investors: Despite lower gas prices in November, price hikes that monthstill remained stubbornly highoverall.\n\nTraders are now pricing in a 76% chance that the Fed raises rates again in January, up from a 60% chance one month ago, according to CME FedWatch, a real-time forecasting tool. The US dollar index surged almost 1% on Thursday, its best day in over a year, as traders leaned into expectations for higher rates.\n\nMeanwhile, fresh signs of strain in the AI buildout rattled investors. Nvidia’s 10-Q filing to the Securities and Exchange Commission late Wednesdaywas riddled with both current and future potential landminesfor investors, including financing challenges related to some of its data center partners.\n\nSeparately, Nscale, a neocloud company that rents out compute power, said it had started a “managed ramp-down” on a major data center in West Virginia, pausing work on the construction project as the London-based company needs to address “project financing.”\n\nNvidia holds more than 5% of Nscale shares after a financing round in October 2025, according to SEC filings. The data center campus where Nscale is pausing construction was developed in collaboration with Nvidia and construction and power-equipment maker Caterpillar.\n\nStocks tied to companies involved in the data center buildout were hit the hardest. Shares of Caterpillar tumbled almost 8%, dragging the Dow lower. Caterpillar has the second-largest weighting in the Dow, so the stock’s moves heavily sway the index.\n\nNvidia shares fell 5.5%, effectively erasing all of their gains since Jensen Huang was reinstated as CEO.\n\nTraders are bracing for further turbulence in the AI trade, and the possibility that other companies that are similar to Nscale could face similar challenges in completing data center projects because of costs.\n\n“The market is in dark or murky water,” said Bret Kenwell, US investment analyst at eToro. “It’s trying to find its footing after what’s been two months of pretty heavy volatility.”\n\nNvidia in its 10-Q filing acknowledged that challenges for neoclouds are “elevated” and companies may face “delays or changes” in the ability to secure financing and complete projects. Shares of neocloud companies Nebius and CoreWeave fell 9.9% and 6.4%, respectively, on Thursday.\n\n“The problem today is back in the AI sector,” Ed Yardeni, president at financial analysis firm Yardeni Research, told CNN.\n\nAfter the news that Nscale was pausing construction on its data center project, Tesla and SpaceX CEO Elon Musk posted on X on Thursday that an AI debt crisis is “already here.” Musk has beenoutspokenabout the challenges facing neocloud companies.\n\n“That hit the AI stocks right between the eyes,” Yardeni said.\n\nThe web of circular financing underpinning the AI boom is unwinding, Yardeni said. However, he added that it’s not clear all of these companies should be in the AI business in the first place — especially if their borrowing plans fall through.\n\n“If they can’t get financing, that is a clear vote of confidence by lenders that they are not appropriate borrowers to be building out AI,” Yardeni said.\n\nThis story has been updated with additional information.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://us.cnn.com/2026/11/20/investing/us-stocks-anthropic-ai",
+      "text": "nearly three weeks"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/05/investing/tech-heavy-nasdaq-plunges",
+      "text": "five weeks"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/business/live-news/federal-reserve-interest-rate-december",
+      "text": "announced a quarter-point rate hike"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/10/economy/us-inflation-cpi-consumer-prices-november",
+      "text": "still remained stubbornly high"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/business/nvidia-sec-filing-jensen-huang",
+      "text": "was riddled with both current and future potential landmines"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/30/business/ai-stocks-bonds-debt",
+      "text": "outspoken"
+    }
+  ],
+  "hash": "40c0d935715a95121ef2dcb12098d06c8a628acaa784018c9156f31ed67f9ab2",
+  "scraped_at": "2026-12-11T23:46:34.395474+00:00"
+}

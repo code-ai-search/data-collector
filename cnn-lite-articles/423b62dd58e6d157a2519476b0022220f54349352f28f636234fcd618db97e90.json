@@ -1,0 +1,37 @@
+{
+  "url": "https://lite.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+  "title": "Chinese-speaking hackers used AI to breach 80 different US government websites in hours, researchers say | CNN Politics",
+  "date": "2026-12-11T23:45:28.568790+00:00",
+  "authors": [
+    "Sean Lyngaas"
+  ],
+  "text": "Source: CNN\n\nChinese-speaking hackers used anAI toolto compromise more than 80 different US government websites in a matter of hours this week, according to new research, underscoring the frantic pace at which AI-assisted hacks are stretching government defenses.\n\nThe compromises included seven federal agencies, multiple federal courts, 10 state agencies and 45 municipal government bodies,according to Infrawatch, a UK-based cyber firm that maps internet traffic. The hackers also tried and failed to break into numerous US military computer servers, according to Infrawatch, which did not name the victims but said the federal agencies included three that have “national security responsibilities.”\n\nUS officials have scrambled to investigate the reported intrusions. Infrawatch said it shared its findings with the US Cybersecurity and Infrastructure Security Agency (CISA), which did not immediately respond to CNN’s request for comment on Friday.\n\nInfrawatch believes the hackers used an AI toolset called Artex — the same tool that US officials suspect was used in the recenthack of an unclassified systemused by the CIA and the Office of the Director of National Intelligence.\n\nThe Chinese-speaking hackers planted what’s known as a web shell on their victims’ computer servers —  malicious code that hackers typically use as a foothold for follow-on activity. The hackers also created a backup path to the server in case they lost access, according to Infrawatch.\n\nCNN could not immediately determine if the hackers gained deeper access into victim networks or what they did with any such access. It was also not immediately clear if the intrusions reported by Infrawatch were related to cyber incidents this week that forced several states totake unemployment benefits systems offline.\n\n“This is one of the fastest and most widespread intrusions I’ve seen in my career,” Infrawatch CEO Lloyd Davies told CNN. “AI has turbocharged the ability of threat actors to operate at speed and scale. What previously might have taken a team of skilled hackers days or weeks can now be accomplished by a single actor in a matter of hours.”\n\nA flurry of AI-enabled hacks in the last month have left some cyber-incident response specialists turning away work because they simply don’t have enough time or personnel to respond. In other cases, the Federal Aviation Administration, banks and theNational Security Agencyhave experienced tech outages that were not maliciously caused but, in some cases, appeared to stem in part from applying fixes to AI-discovered vulnerabilities.\n\nThe Trump administration has also in recent weeks been without two key Senate-confirmed cybersecurity positions: White House national cyber director and the director of CISA, after Trumpfiredthe former White House cyber director last month. Trump’s nominees for both positions cleared Senate committee on Friday, but their path to confirmation is uncertain.\n\nThe smash-and-grab operation documented by Infrawatch began after Microsoft disclosed a vulnerability in one of its widely used software packages. Cybersecurity researchers around the world warned that hackers soon began exploiting the flaw at scale, with the help of AI tools. Microsoft released a fix for the vulnerability on Tuesday.\n\nAnother cybersecurity expert told CNN that the Infrawatch findings aligned with what they have seen in the last week — rampant exploitation of the Microsoft bug, among others.\n\n“I have different visibility of the same issue and, yes, it’s that bad,” said another cybersecurity researcher who monitors internet traffic but declined to be named to protect clients. “I have the same or more government victim numbers, so I’d trust what they say from their visibility. It’s a shitshow.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/business/tech/ai-news-artificial-intelligence-updates",
+      "text": "AI tool"
+    },
+    {
+      "url": "https://infrawatch.com/blog/artex-us-government-servers-nemesiis",
+      "text": "according to Infrawatch"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/24/politics/cia-odni-hack-unclassified-information",
+      "text": "hack of an unclassified system"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "text": "take unemployment benefits systems offline"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/17/politics/highly-classified-national-security-communications-network-goes-down",
+      "text": "National Security Agency"
+    },
+    {
+      "url": "https://www.cnn.com/2026/11/19/politics/national-cyber-director-replaced-sean-cairncross",
+      "text": "fired"
+    }
+  ],
+  "hash": "423b62dd58e6d157a2519476b0022220f54349352f28f636234fcd618db97e90",
+  "scraped_at": "2026-12-11T23:45:28.568804+00:00"
+}
