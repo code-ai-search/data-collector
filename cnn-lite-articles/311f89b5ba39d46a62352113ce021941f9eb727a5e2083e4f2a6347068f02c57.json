@@ -1,0 +1,25 @@
+{
+  "url": "https://lite.cnn.com/2026/12/12/business/european-airlines-data-compromised",
+  "title": "Airlines say data from over half a million customers has been compromised | CNN Business",
+  "date": "2026-12-13T21:59:16.527239+00:00",
+  "authors": [
+    "Associated Press"
+  ],
+  "text": "Source: CNN\n\nThree European budget airlines say the data of hundreds of thousands of passengers has been compromised in data breaches, the latest in a rapidly growing list of cybersecurity incidents around the world.\n\nIrish carrier Ryanair said Friday that the names, contact details and booking reference numbers of 500,000 passengers were compromised in a breach of third-party payment platform APEXX Global.\n\n“We are notifying all affected customers and implementing measures to protect these bookings from unauthorized interference,” Ryanair said in a statement. “Pending full resolution of the incident, APEXX is not processing any Ryanair payments.”\n\nBritish airline Jet2 said information from 75,000 customers had been compromised in the APEXX breach, including 23 whose payment details were accessed.\n\nAPEXX said it had “recently identified a security incident affecting part of our systems” but that it had been “quickly contained.”\n\nIn a separate incident, Hungary-based Wizz Air said an “unauthorized third party” had accessed customer email addresses, including password hashes — string of characters generated from customers’ airline account passwords. It said payment details were not affected.\n\nGovernments and companies around the world have stepped up their warnings about the escalatingcybersecurity riskfueled by artificial intelligence.\n\nIn recent weeks, cyberattacks have targeted a number of government-related departments and organizations around the globe, including the CIA, a key European Union institution, the Canadian and Greek governments and Britain’s welfare department.\n\nOn Friday, the governor ofMaryland declared a state of emergencyover the cyberattacks that have forced shutdowns of government web portals in states across the US over the past week.\n\nThis week, a cybersecurity researcher published what he said were copies of the passports of celebrities, world leaders and other public figures,includingOpenAI chief Sam Altman and Prince Harry and his wife Meghan, after accessing millions of personal records on immigration systems in six countries.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2025/06/28/business/cyberattacks-airlines-fbi-criminal-group",
+      "text": "cybersecurity risk"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "text": "Maryland declared a state of emergency"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/11/world/harry-meghan-passports-cyber-security-intl-hnk",
+      "text": "including"
+    }
+  ],
+  "hash": "311f89b5ba39d46a62352113ce021941f9eb727a5e2083e4f2a6347068f02c57",
+  "scraped_at": "2026-12-13T21:59:16.527252+00:00"
+}

@@ -1,0 +1,25 @@
+{
+  "url": "https://lite.cnn.com/2026/12/12/politics/cyberattacks-social-security-administration-cuts-off-states",
+  "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks | CNN Politics",
+  "date": "2026-12-13T21:58:54.170492+00:00",
+  "authors": [
+    "Associated Press"
+  ],
+  "text": "Source: AP\n\nThe Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect its huge trove of data from also being affected bycyberattacksthat haveimpacted state computer systemsthis month.\n\nThe decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. But the exact impact depends on how states use the federal information and what adjustments they could make now. States did not lay out their intentions on Saturday.\n\nA spokesperson for the SSA, which holds data about everyone with a Social Security number and maintains the US’s main database of deaths, said in an email Saturday that it is looking for ways to restore access for state systems that have not been hit in the wave of attacks or that have been “confirmed secure.”\n\n“To safeguard Americans’ data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,” the spokesperson said.\n\nThe agency did not respond to emailed follow-up questions about how long that might take — or what it would mean for state benefits. The National Association of State Workforce Agencies, an organization for state agencies that run unemployment, also did not respond to emails seeking comment on Saturday. The Associated Press reached out to more than 20 states on Saturday but did not get responses to questions about the SSA move.\n\nMichele Evermore, a former US Department of Labor official who is now a senior policy fellow at the National Employment Law Project, said the impact of the decision will vary by state.\n\nShe said it is most likely to keep states from verifying new unemployment claims and less likely to impact payment of continuing claims. There have been an average of about 192,000 new claims a week lately, and nearly 1.7 million continuing claims nationally.\n\nBut even for new claims, she said, some states might be able to use other means to verify claimants’ information. More people could be affected if the connections remain down for an extended period.\n\nEvermore also said that the Social Security Administration’s action could underscore the scale of the cyberattacks.\n\n“If the SSA thinks that they’re somehow going to get contaminated by touching these systems, the hack must have been pretty enormous,” she said.\n\nSince December 4, several state government systems have sustained attacks, which experts believed used artificial intelligence tools to allow the attackers to move faster and in more places.\n\nMore than a dozen states this week told The Associated Press that at least one of its computer portals had recently been impacted. Experts believe the number is higher than that.\n\nThe federal government has opened a criminal investigation.\n\nCongress and the Trump administration havecut federal fundingfor state and local governments to combat cyberattacks in recent years.\n\nBesides unemployment insurance programs, some state payment operations and health insurance exchanges were struck.\n\nOn Friday, President Donald Trump ordered a federal cybersecurity review and directed his administration to require states to follow certain security protocols to continue receiving some grants. Meanwhile, Maryland Gov. Wes Moore became the first to declare a state of emergency amid the attacks; he also said Maryland National Guard cybersecurity specialists would be mobilized.\n\nThe unemployment systems remained offline in at least four states — Kansas, Maryland, Missouri and Texas — as of Saturday afternoon. Some that had been down, including those in New Jersey and Wisconsin, have returned to service.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/12/12/us/ai-cyberattacks-hacking-tools-crime",
+      "text": "cyberattacks"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "text": "impacted state computer systems"
+    },
+    {
+      "url": "https://www.cnn.com/2025/07/25/politics/fema-propose-cuts-disaster-security-grants",
+      "text": "cut federal funding"
+    }
+  ],
+  "hash": "b9edd8090c3a50148ac49a617f365d3154cb01e8c71475fc7593795a846be0f9",
+  "scraped_at": "2026-12-13T21:58:54.170506+00:00"
+}
