@@ -1,0 +1,25 @@
+{
+  "url": "https://lite.cnn.com/2026/12/14/politics/fbi-busts-cyberattacks-schools-hospitals-banks",
+  "title": "FBI busts criminal group it alleges launched cyberattacks on US schools, hospitals and banks | CNN Politics",
+  "date": "2026-12-15T02:15:08.057335+00:00",
+  "authors": [
+    "Sean Lyngaas"
+  ],
+  "text": "Source: CNN\n\nOne person has been arrested and hundreds of computer servers were seized in a crackdown by the FBI and its international partners on a Russian-speaking ransomware gang that is accused of extorting $400 million from victims in recent years.\n\nLaw enforcement also seized over $3 million in cryptocurrency from the cybercrime group known as Akira. It’s a major effort by the FBI and its partners to disrupt a rampant criminal group that the bureau has blamed for over 1,800 cyberattacks on schools, hospitals, banks and other infrastructure in the US.\n\nThe arrest took place in Romania, the Justice Department said, but the operation was global: authorities from Japan to Poland participated.\n\nIt’s the latest effort by the FBI and allied law enforcement agencies to put a dent in the lucrative ransomware industry, which has cost businesses worldwide billions of dollars in the last decade. Ransomware attackers typically steal and encrypt data from organizations and demand payment in exchange for not leaking the data.\n\nAkira has long been a top target of the Justice Department’s cybercrime investigators. Aformon the FBI’s website asks victims of the ransomware group to report on any interactions they may have had with the hackers.\n\nLike other Russian-speaking ransomware gangs, Akira appears to have a connection to a notorious group known as Conti. After Conti declared support for Vladimir Putin’s full-scale invasion of Ukraine in 2022, a Ukrainian researcherleaked a trove of documentsthat showed connections between the group and a Russian intelligence service. Conti’s members subsequently rebranded and formed other groups.\n\nA spate of Akira-linked hacks in 2023 kicked triggered the FBI investigation into the gang. But Monday’s announcement likely won’t be the latest law enforcement action against the group. Cybercriminal groups tend to regroup and continue operating unless all of their members are arrested. Russia has historically balked at extraditing accused ransomware ringleaders who live on Russian soil.\n\nThe Justice Department’s years-long war on ransomware has taken a significant turn in the last year as the bureau has uncovered multiple cases of cybersecurity executives who have allegedly colluded with ransomware groups. In October,the FBI arresteda Canadian cybersecurity executive and ransomware expert as part of the investigation of a damaging hack that exposed the sensitive data of current and former FBI employees.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://forms.fbi.gov/victims/akiraransomwarevictims",
+      "text": "form"
+    },
+    {
+      "url": "https://www.cnn.com/2022/03/30/politics/ukraine-hack-russian-ransomware-gang",
+      "text": "leaked a trove of documents"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/09/politics/fbi-arrest-shinyhunters-hack",
+      "text": "the FBI arrested"
+    }
+  ],
+  "hash": "075a83f8b1fefdf7fd5acde3f789c13b6dad411ad469b079e10e7652bd5aa01e",
+  "scraped_at": "2026-12-15T02:15:08.057349+00:00"
+}
