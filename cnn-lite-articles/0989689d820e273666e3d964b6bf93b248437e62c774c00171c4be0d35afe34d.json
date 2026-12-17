@@ -1,0 +1,26 @@
+{
+  "url": "https://lite.cnn.com/2026/12/16/tech/new-york-attorney-general-is-investigating-nvidia",
+  "title": "New York Attorney General Letitia James opened probe into Nvidia | CNN Business",
+  "date": "2026-12-17T13:31:34.933512+00:00",
+  "authors": [
+    "Allison Morrow",
+    "Gloria Pazmino"
+  ],
+  "text": "Source: CNN\n\nNew York Attorney General Letitia James opened an investigation last month into Nvidia’s board and what the company’s board of directors knew about CEO Jensen Huang’s extramarital affairs, two people familiar with the matter told CNN Wednesday.\n\nJames’ investigation, which was reported earlier bythe Wall Street Journal, is the second state-led probe of Nvidia and Huang, who has admitted to having multiple affairs, including a relationship with an executive suspected of being a Chinese intelligence asset.\n\nJames’ office is seeking all communications going back to January 1, 2023 between officers, directors, board members and executives and the White House, one of the people familiar with the probe said. Investigators are also seeking communications from the Commerce Department, the Department of Justice and the State Department.\n\nCalifornia’s Attorney General Rob Bonta last month served the company with a subpoena seeking information about whether Nvidia misled investors and whether its advanced AI chips or confidential information may have been passed to the Chinese government.\n\nBonta said in November that the conduct of Nvidia’s board and its CEO raised “bright red flags” that prompted his office’s investigation.\n\n“Nvidia is in a messy, transnational situation but the underlying principle of our corporate securities law is clear: Companies cannot mislead their investors.”\n\nNvidia didn’t immediately respond to CNN’s request for comment.\n\nIn a regulatory filing last week, Nvidia disclosed that “multiple” state authorities were investigating the company’s dealings with Megaspeed, the Singapore-based cloud computing company thatthe Justice Department has accused of beinginvolved in a scheme to circumvent US export restrictions to funnel Nvidia’s advanced AI chips into China. Megaspeed was formerly run by Alice Huang, a Chinese national whom Jensen Huang has said he had an affair with.\n\nIn the same filing, dated December 9, Nvidia said that the Securities and Exchange Commission and the departments of Justice and Commerce were also investigating “export control compliance, Mr. Huang’s relationships, decisions, and actions, our internal controls, our Board of Directors’ decisions with regard to Mr. Huang and its oversight of NVIDIA, and/or our public disclosures.”\n\nUS Attorney General Todd Blanche has said Nvidia and Huang are not targets of a DOJ investigation.\n\nThe New York investigation adds to the intense scrutiny on Nvidia and Huang, who testified to US lawmakers this month that the company had not found evidence that Megaspeed diverted chips to China.\n\nHuang was briefly fired by the board last month but resumed the top job after just 11 days amid pressure from the Trump administration. After an initial rally, Nvidia shares have tumbled, losing roughly half their value since peaking in October.\n\nNvidia’s dealings with Megaspeed have also raised questions about the Trump administration’s management of crucial US exports and some officials’ personal relationships with Huang. Several congressional committees have begun looking into the economic and national security fallout from China gaining access to the chips, and Commerce SecretaryHoward Lutnick is expected to facea barrage of questions from Republicans and Democrats on Thursday when he testifies on Capitol Hill.\n\nCorrection:This article has been updated to note that the Department of Justice has said Nvidia and Jensen Huang are not the targets of an investigation.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e",
+      "text": "the Wall Street Journal"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/08/politics/nvidia-megaspeed-super-micro-indictment",
+      "text": "the Justice Department has accused of being"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/16/politics/lutnick-senate-nvidia",
+      "text": "Howard Lutnick is expected to face"
+    }
+  ],
+  "hash": "0989689d820e273666e3d964b6bf93b248437e62c774c00171c4be0d35afe34d",
+  "scraped_at": "2026-12-17T13:31:34.933526+00:00"
+}
