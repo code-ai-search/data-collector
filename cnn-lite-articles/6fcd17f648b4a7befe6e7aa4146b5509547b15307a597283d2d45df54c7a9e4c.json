@@ -1,0 +1,61 @@
+{
+  "url": "https://lite.cnn.com/2026/12/17/americas/canada-digital-disruption-checklist-ai-cyberattacks-latam-intl",
+  "title": "Canada issues emergency checklist as it warns of AI-enabled cyberattacks | CNN",
+  "date": "2026-12-19T12:35:42.220201+00:00",
+  "authors": [
+    "Mitchell McCluskey"
+  ],
+  "text": "Source: CNN\n\nCanada is the latest country to urge its citizens to prepare for AI-enabled cyberattacks that could disrupt banking, communications, power, and other national infrastructure.\n\nOn Tuesday, Ottawa published a “digital disruption checklist,” which recommends following common online security strategies, like using a password manager and enabling multi-factor authentication.\n\nIt alsoincludesemergency preparedness measures, like keeping a small amount of cash, printing out versions of important records and maps, and setting aside supplies for at least 72 hours “if essential services are disrupted.”\n\nAn accompanyingassessmentfrom the Canadian Centre for Cyber Security advised that it is “very likely” that Canada will be harmed by cyber activity from state adversaries over the next two years — a threat that has grown with the widespread adoption of AI.\n\n“Cyberattacks are becoming increasingly automated, with AI agents carrying out complex operations against many targets at a speed and scale that would once have required teams of people,” the center head Rajiv Gupta wrote.\n\nThe memo sent a jolt through the Canadian public, calling into question the nature of the threat faced by Canada and how the government is positioned to deal with such cyberattacks.\n\nCanada’s minister of finance and national revenue, François-Philippe Champagne, toldpublic broadcaster CBC Radiothat Canadians should be confident in their “resilient” banking system, but that AI introduces a new level of “frequency and sophistication” to cyberattacks.\n\n“This is about being vigilant; this is about being prepared; this is about Canadians’ ability to withstand any type of attack that may have short-term disruptions to their daily life,” said Public Safety Minister Gary Anandasangareein an appearanceon Canada’s CTV.\n\nCanadian officials have repeatedly warned of various threats from adversarial actors who use AI to augment their campaigns.\n\nOn Wednesday, Dan Rogers, the director of Canada’s spy agency, warned of mounting security threats from Russia, Iran, and China leveraging new technologies.\n\n“Rapid technological change and escalating cyber threats are putting at risk the infrastructure that sustains our daily lives. And our society is deeply affected when polarized views about global events become extreme and turn to localized hate or violence,” Rogers said.\n\nRogers warned that foreign investments and infrastructure development can present risks to the country’s security.\n\n“Our footprint in Canada risks opportunities for espionage. Interconnectedness gives rise to increased cyber vulnerabilities. Access to Canadians’ data and technology can be used against us. And overreliance on foreign partners can erode our sovereignty,” he said.\n\nCanada still faces gaps in uniformly applying protective guidance, Anandasangaree told CTV, adding that the government is working to align all of Canada’s critical infrastructure to brace for these threats.\n\n“One of the challenges that still exist is making sure that our territories and provinces are aligned. They’re all in different stages of protecting their infrastructure,” Anandasangaree said.\n\nCanada’s warning follows measures taken by other countries as the world grapples with intensifying AI-driven cyberattacks.\n\nTheUnited Kingdom,France, andNew Zealandhave recently advised citizens to be prepared for general threats by assembling a kit of supplies.\n\nLast year, the European Unionoutlineda similar preparedness strategy to be “ready for anything,” including natural disasters and hybrid attacks.\n\nThe impact from these threats has alreadybecometangible.\n\nAfter the UK’s energy sector was targeted by a cyberattack in June, its Prime Minister Andy Burnham told reporters at the G20 summit in Miami that the British government is “almost certain” that Russia’s Federal Security Service (FSB) was behind the threat.\n\nA cyberattack on Australia’s largest supermarket chain, Woolworths, forced the business to halt online shopping services and supplier deliveries, leading to empty shelves in some stores.\n\nIn October, hackers targeted hundreds of French supermarkets byraising the temperatureof refrigerators and freezers, leading to fires and spoiled food. Weeks later, another wave of attacks targeted refrigeration equipment across Europe, including blood banks in France and supermarkets in Sweden, Belgium, and Luxembourg.\n\nCanada has also faced such attacks.\n\nIn November, hackersaccessedCanada’s digital platform used to regulate exports, a breach that “appears to be the result of malicious cyber threat actors using AI-enabled tools,” according to Foreign Affairs Minister Anita Anand.\n\nAt an address last week at Canada’s House of Commons in December, Prime Minister Mark Carneyspoke of an intrusionat Canada’s foreign ministry that was “quickly contained” while warning that Canadian’s “should expect a period of cyber-related disruptions in many sectors and countries.”\n\n“Prosperity and sovereignty will increasingly belong to those nations that can build, adopt, and govern AI on their terms,” he said, “Humans, not algorithms, must remain in control.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cyber.gc.ca/en/guidance/digital-disruption-checklist",
+      "text": "includes"
+    },
+    {
+      "url": "https://www.cyber.gc.ca/en/guidance/national-cyber-threat-assessment-2027-2028",
+      "text": "assessment"
+    },
+    {
+      "url": "https://www.cbc.ca/radio/thecurrent/champagne-digital-disruption-checklist-9.7465568",
+      "text": "public broadcaster CBC Radio"
+    },
+    {
+      "url": "https://x.com/CTV_PowerPlay/status/2132976328345276531",
+      "text": "in an appearance"
+    },
+    {
+      "url": "https://nationalpreparednesscommission.uk/news/government-launches-be-ready-campaign/",
+      "text": "United Kingdom"
+    },
+    {
+      "url": "https://x.com/Prefet76/status/2115115111861866888",
+      "text": "France"
+    },
+    {
+      "url": "https://www.civildefence.govt.nz/about/news-and-events/news-and-events/be-prepared-for-a-cyber-incident-or-technology-outage",
+      "text": "New Zealand"
+    },
+    {
+      "url": "https://x.com/hadjalahbib/status/1904858985972351264",
+      "text": "outlined"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk",
+      "text": "become"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/12/europe/france-supermarket-cyberattack-fridges-intl",
+      "text": "raising the temperature"
+    },
+    {
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+      "text": "accessed"
+    },
+    {
+      "url": "https://www.pm.gc.ca/en/news/speeches/2026/12/09/prime-minister-carney-addresses-house-commons-canadas-strategic-autonomy",
+      "text": "spoke of an intrusion"
+    }
+  ],
+  "hash": "6fcd17f648b4a7befe6e7aa4146b5509547b15307a597283d2d45df54c7a9e4c",
+  "scraped_at": "2026-12-19T12:35:42.220216+00:00"
+}
