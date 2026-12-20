@@ -1,0 +1,49 @@
+{
+  "url": "https://lite.cnn.com/2026/12/18/economy/lutnick-ai-chips-export-controls",
+  "title": "The Senate’s grueling Lutnick hearing missed a crucial truth about the AI market | CNN Business",
+  "date": "2026-12-20T12:41:33.967285+00:00",
+  "authors": [
+    "Analysis by David Goldman"
+  ],
+  "text": "Source: CNN\n\nWielding a sledgehammer, Rep. Helen Delich Bentley took the first swing.\n\nThe Maryland congresswoman and eight of her Republican peers propped up a Toshiba boombox on an overturned trash can in front of the Capitol, picked up sledgehammers and smashed the radio to smithereens. The July 1, 1987, stunt was in protest ofToshiba’s deal with a Norwegian company to surreptitiously manufacture and sell submarine propeller blades to the Soviets, in violation of multilateral export restrictions coordinated by the United States.\n\nThe scene may have been absurd, but it illustrates how export controls don’t always work; they can just delay the inevitable or unleash unintended consequences on global trade. The most recent example is the US government’s current attempts to cut off China’s access to top-of-the-line AI chips.\n\nThe Senate Banking Committee on Thursdayunleashed fury on Commerce Secretary Howard Lutnickfor overseeing arelatively loose enforcementof America’s restrictions on AI chips to China. Despite those export controls,China has been able to accesssome of the most sensitive US technology through multiple channels, including smuggling,foreign shell companies, espionage and replication – albeit in relatively small amounts. China has 1.5 gigawatts of banned AI chips deployed in its data centers, according to analytics firmSemiAnalysis– enough, perhaps, to power a data center.\n\nStill, America’s restrictions have been effective – but perhaps not in the way the Trump administration intended. Its limited access to top-tier AI chips incentivized Chinato build its own extensive chip-production capabilities. Though still far behind the United States, Huawei is gaining ground. Meanwhile, China’s AI models have just about caught up to US models and are surging in popularity around the world.\n\nSenators on Thursday asked legitimate, probing questions about whether Lutnick helped circumvent the Trump administration’s China policy by turning a blind eye to potential violations of US export controls on AI chips. But the notion that the United States can simply implement a “no chips for China” policy and win the AI race is belied by history and by China’s AI advances.\n\nThe market always finds a way.\n\nThe 1987 congressional investigation into Toshiba revealed that the Japanese company’s partner, Norway’s Kongsberg, had been working for nearly two decades with machine tooling companies across Europe to bypass export controls and sell equipment to the Soviets. NATO enforcement was lacking, the investigation revealed, prompting some lawmakers to push for significantly stricter penalties and purchase bans for violators.\n\nBut the US military objected, citing national security risks: Kongsberg was a manufacturer of Penguin missiles used during the Cold War. Congress eventually wrote a watered-down export control bill, and former President Ronald Reagan signed it into law in August 1988.\n\nThe saga demonstrates how every restriction onthe movement of sensitive technology comes with a consequence. Squeeze one end of the hose, and the water comes out the other end. Squeeze that end, and the water bursts through.\n\nThe first Trump administration implemented its aggressive trade restrictions with China in 2020, and the Biden administration expanded them. The second Trump administration, for the most part, has cracked down even further: The restrictions effectively eliminated Chinese cars from entering the US market. They banned Huawei from building out America’s 5G network. And they were supposed to return chip fabrication to the United States and prevent China from accessing high-end AI chips.\n\nBut it hasn’t entirely worked.\n\nChinese cars have grown enormously popular around the world. Brands like BYD, Geely and Changan are practically everywhere outside of the United States: They comprised 13% of the European market in the latest quarter of 2026, according toSchmidt Automotive Research.\n\nThe United States has made progress bringing some chip manufacturing onshore, but Nvidia’s chip fabrication relies primarily on Taiwan – an island 78 miles off the coast of mainland China.\n\nAnd today, Huawei remains the world’s largest telecom equipment manufacturer, commanding more than a third of the global market, according to the research nonprofitInformation Technology & Innovation Foundation. It’s only grown since the US export restrictions.\n\nAmerica’s export restrictions forced Huawei to develop its own hardware, including high-powered chips that would eventually be used for AI. When the Trump administration temporarily banned exports of Nvidia’s second-tier H20 chips to China last year, demand for Huawei’s Ascend 910C chips surged, prompting the Trump administration to reverse its decision a few months later.\n\nAdvocates of America’s export control policy concede that China will continue to make progress on its own – but they note the restrictions have given the United States a sizeable lead in AI chip development.\n\n“The exciting thing is we’re far ahead” of China in AI chipmaking, said Matt Lohstroh, cofounder of modular data center company GigaEnergy. “Huawei chips are pretty crap.”\n\nBut theUnited States may have unintentionally helped China accelerate plans to create a competitive AI ecosystem.\n\nForcing China to operate its AI on Huawei chips has unleashed a host of Chinese AI models that don’t run on American software architecture. That software has surged in popularity because they tend to be less-power-hungry and far cheaper than US models to use.\n\n“Closed-weight” models, controlled soup to nuts predominantly by OpenAI and Anthropic, make up just 22% of all tokens spent, according to a report on developer platformOpenRouter. That’s compared to 78% for “open-weight” models that are free to download, cheaper to run and typically made in China.\n\nAnd there’s a real concernthat new software will be hard to dislodge. When you enter an ecosystem – like Apple’s iOS or Microsoft’s Windows – you tend not to leave it. Lutnick’s argument that the United States should allow China to access some of its AI hardware to get China “addictedto the American technology stack” – a policy echoed by Nvidia CEO Jensen Huang – is debatable but far from ridiculous.\n\n“At the end of the day, what we want really isn’t chips but it’s AI,” said Scott Kennedy, senior adviser for Chinese Business and Economics at the Center for Strategic and International Studies. “Even though US has maintained a significant advantage in chips, there are other ways to measure success in AI – where the lead is much smaller.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/11/14/tech/china-megaspeed-nvidia-scandal-hnk-intl",
+      "text": "unleashed fury on Commerce Secretary Howard Lutnick"
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2122519830381346945",
+      "text": "relatively loose enforcement"
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2122519830381346945",
+      "text": "China has been able to access"
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2122519830381346945",
+      "text": "foreign shell companies"
+    },
+    {
+      "url": "https://x.com/SemiAnalysis_/status/2122519830381346945",
+      "text": "SemiAnalysis"
+    },
+    {
+      "url": "https://www.schmidtmatthias.de/post/chinese-brand-share-of-the-w-european-car-market-to-peak-at-15-according-to-latest-study",
+      "text": "Schmidt Automotive Research"
+    },
+    {
+      "url": "https://itif.org/publications/2025/10/27/backfire-export-controls-helped-huawei-and-hurt-us-firms/",
+      "text": "Information Technology & Innovation Foundation"
+    },
+    {
+      "url": "https://openrouter.ai/state-of-ai/2026#ch-2",
+      "text": "OpenRouter"
+    },
+    {
+      "url": "https://www.cnbc.com/2025/07/15/howard-lutnick-says-china-is-only-getting-nvidias-4th-best-ai-chip.html",
+      "text": "addicted"
+    }
+  ],
+  "hash": "3c3f53f5f8d83bd0b5aaf2862b91f1b5f28b232d2f22e708554da81577b0750d",
+  "scraped_at": "2026-12-20T12:41:33.967298+00:00"
+}
