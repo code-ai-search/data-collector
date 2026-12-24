@@ -1,0 +1,49 @@
+{
+  "url": "https://lite.cnn.com/2026/12/21/politics/us-military-chinese-made-software-security-flaw",
+  "title": "US military acquired Chinese-made software with serious security flaw, researchers say | CNN Politics",
+  "date": "2026-12-24T14:10:14.437831+00:00",
+  "authors": [
+    "Sean Lyngaas"
+  ],
+  "text": "Source: CNN\n\nA vulnerability in Chinese-made software has been discovered buried in the IT supply chainof a US military service branch, according to a cybersecurity contractor who reviewed the software and spoke exclusively to CNN.\n\nA hacker with the right existing access to a Pentagon system that runs the flawed software could, intheory, steal data from or disrupt that system — or plant a “backdoor” for continuous covert access, according to the contractor, Hunted Labs, which declined to name the military service branch. The vulnerable code, however, never made it onto the military service’s systems.\n\n“The main concern is that a small, widely reused dependency with this vulnerability can become a hidden access point, enabling negative outcomes ranging from intelligence collection to mission degradation and/or strategic failure,” Hunted Labs said areportpublished Monday.\n\nThe underlying software was originally written by engineers from Chinese tech giant Alibaba, one of numerous companies that the Pentagonlistsas having alleged ties to the Chinese military. Companies on the list are generallyrestrictedfrom doing business with US defense agencies.Alibaba has denied being a “Chinese military company” andchallengedthe Pentagon listing in a federal court.\n\nThe US military service acquired software that used that Chinese-made code earlier this year through a US company and asked Hunted Labs to scour it for security issues before the service installed it. The service was unaware of the vulnerable software until Hunted Labs found it, the firm said.\n\nThe discovery underscores the steep challenge the Defense Department has in ridding vulnerable Chinese-made code from the vast constellation of software suppliers the department relies on. A Pentagondirectivethat took effect in September requires agencies to more closely scrutinize foreign ownership or influence on exactly the type of software that Hunted Labs inspected.\n\nFor years, US officials have accused governments such as China and Russia of conducting wide-ranging hacking operations to steal secrets from US defense contractors (Beijing and Moscow have denied this). Central to US officials’ concerns has been software developed in those countries that could offer the Chinese or Russian spy services a foothold into the US defense supply chain.\n\nThe huge number of software developers whose code is used by US government agencies makes transparency a challenge.\n\n“I think a lot of people are playing catchup to that policy,” Hunted Labs co-founder Hayden Smith told CNN, referring to the Pentagon’s directive from September. Some software suppliers to the Pentagon “are completely unaware of it,” he said. “A lot of people look at it like, ‘What do I do? How do I solve this problem?’”\n\nThe software that Smith’s team inspected is an “open source” version of software made by Alibaba, the e-commerce firm with headquarters in China and an office in California. The Alibaba softwareessentially powers applications used in cloud computing.\n\nOpen-source software is open for anyone to inspect or modify. It powers major tech firms and government agencies worldwide because software developers build open-source code into their products. It offers a level of transparency in that independent experts can review the code. But that open-tent policy also presents security challenges.\n\nCNN shared Hunted Labs’ findings with Alibaba. The company had no on-the-record statement on the report by publication time.\n\nThe Office of the Secretary of Defense did not respond to multiple requests for comment.\n\nThe process for fixing the bug is ongoing and, so far, closely held.\n\nHunted Labs did not report the vulnerability to Alibaba. Smith told CNN his first obligation was to get the issue fixed for his client, the US military service branch, which he did. At a time when artificial intelligence has made mass exploitation of certain software bugseasier and much faster,the US military might not have much time to react once Smith goes public with his findings this week, he reasoned.\n\nSmith said he plans to send technical information on the bug this week to an independent US organization for classifying software vulnerabilities. Assuming a fix is made broadly available, it’ll be up to the open-source software community to apply it.\n\nIt is unclear how widely used the software package is within the Pentagon, but Hunted Labs said anyone doing business with the US government should replace the software or fix the vulnerability. Other US agencies and companies that may be using the software will have to assess the risk of doing so.\n\nTrump administration officials have reportedly expressed other security concerns about Alibaba. A White House memo claimed that Alibaba employees had transferred knowledge about zero-day, or previously unknown, software flaws to the Chinese military, the Financial Timesreportedlast year. (It was a zero-day flaw that Hunted Labs said it found.)\n\nIn a statement to CNN, an Alibaba spokesperson denied the claims in the Financial Times story, calling them “complete nonsense.” The White House did not respond to multiple requests for comment asking about the reported memo.\n\nHunted Labs’ finding isn’t a one-off. Another firm, American Intelligence, recentlydisclosedthat it found numerous instances of the Air Force’s software delivery platform using code published by Alibaba and other Chinese companies Tencent, Huawei and Baidu.\n\nAn Air Force spokesperson did not comment when CNN asked about the American Intelligence report. The spokesperson instead sent a statement that read, in part: “The Department [of the Air Force] continues to assess and modernize its enterprise cloud capabilities to meet evolving mission, security, resilience, and user requirements.”\n\nAddressing potential security risks stemming from foreign-influenced coders who contribute to open-source software projects is an ongoing challenge, said George Barnes, who leads the cyber practice at Red Cell Partners, an incubation firm that has invested in Hunted Labs.\n\nBarnes, who is former deputy director of the National Security Agency, told CNN: “[I]f I were sitting in my old seat and was being briefed on [the Hunted Labs report], I’d immediately be skeptical of the developers’ intentions and wonder why a zero-day like this persisted in a publicly available, widely used project.”\n\nIn 2021, Ohio-based cybersecurity firm Finite State released a detailedstudyof alleged supply-chain risks stemming from another Chinese tech giant, Huawei. Finite State CEO Matt Wyckhouse told CNN that the issues raised in the report are no less relevant five years later.\n\n“Every company that sells software to the Pentagon builds on hundreds or thousands of commercial and open-source components, and most of those arrived as a dependency of something else,” Wyckhouse said. “Nobody on the contract picked them.”\n\n“Even a perfect map of where code came from wouldn’t tell you which code is dangerous,” he added. “For that, you have to test it.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.huntedlabs.com/threat-reports/project-drop-shipper-exposing-an-open-source-package-delivering-a-zero-day",
+      "text": "report"
+    },
+    {
+      "url": "https://media.defense.gov/2026/Jun/08/2003945537/-1/-1/1/ENTITIES-IDENTIFIED-AS-CHINESE-MILITARY-COMPANIES-OPERATING-IN-THE-UNITED-STATES-IN-ACCORDANCE-WITH-SECTION-1260H.PDF",
+      "text": "lists"
+    },
+    {
+      "url": "https://www.mofo.com/resources/insights/260626-dod-expands-the-section-1260h-chinese-military-companies-list#_ftn1",
+      "text": "restricted"
+    },
+    {
+      "url": "https://www.reuters.com/legal/litigation/alibaba-wins-injunction-against-pentagon-contract-restrictions-tied-china-2026-10-27/",
+      "text": "challenged"
+    },
+    {
+      "url": "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/843001p.pdf",
+      "text": "directive"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/11/politics/chinese-speaking-hackers-ai-breach-80-us-government-websites",
+      "text": "easier and much faster,"
+    },
+    {
+      "url": "https://www.ft.com/content/30fb83a0-8cb9-4805-b5d2-19b5ef510043?syn-25a6b1a6=1",
+      "text": "reported"
+    },
+    {
+      "url": "https://www.americanintelligence.com/news/iron-bank-supply-chain-findings",
+      "text": "disclosed"
+    },
+    {
+      "url": "https://finitestate.io/resources/huawei-supply-chain-assessment",
+      "text": "study"
+    }
+  ],
+  "hash": "c95218344643f9bdd14c1a074d81443d3dca83504ff4efa02e9ab616d6e616d6",
+  "scraped_at": "2026-12-24T14:10:14.437844+00:00"
+}
