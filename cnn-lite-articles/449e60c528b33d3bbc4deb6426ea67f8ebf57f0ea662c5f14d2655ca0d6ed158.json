@@ -1,0 +1,29 @@
+{
+  "url": "https://lite.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl",
+  "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement | CNN",
+  "date": "2026-12-25T14:05:28.047534+00:00",
+  "authors": [
+    "Kara Fox"
+  ],
+  "text": "Source: CNN\n\nA court in the Netherlands has ordered the US tech giant Meta to immediately stop selling its smart glasses, ruling that the devices can be used to record others without their knowledge or consent and infringe on their privacy.\n\nIn its Thursday ruling, the Amsterdam District Court also barred Meta from processing recordings of people living in the Netherlands for the purposes of training AI models.\n\nA Meta spokesperson told CNN that the company “fundamentally disagree(s)” with the ruling and plans to appeal it.\n\nThe decision marks a significant victory fortech accountabilityand could have repercussions far beyond the Netherlands’ borders. Privacy laws at the heart of the case — including the EU’s landmark General Data Protection Regulation (GDPR) — apply to dozens of European countries, and campaigners hope the ruling means other countries may follow suit.\n\n“It is sufficiently plausible that the glasses are also used to record others without their knowledge, and that they could therefore lead to large-scale and systematic unlawful infringements on personal privacy,” the court said in a statement.\n\nOfflimits, an independent online safety group based in the Netherlands brought the case along with the tech watchdog Firewall and the Dutch Consumers’ Association.\n\nRobbert Hoving, president of Offlimits, told CNN that they were initially contacted by victims ofupskirting, many of whom are young women. He said the group brought its case forward to prevent a “tsunami of future victims,” and to demand accountability.\n\nMeta argued that users should bear responsibility for misuse, an argument the court rejected.\n\nA spokesperson for Meta said that the ruling was “based on an incorrect assessment of how our products and privacy protections work,” and argued that their glasses are “built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations.”\n\nIf Meta does not comply with the court ruling, it faces a penalty of €100,000 ($107,000) a day, capped at €10 million, starting January 18, 2027.\n\nHoving, from Offlimits, said he hopes that the ruling will serve as an example for people around the world to see that “human rights are non-negotiable in the offline world – and also in the online world.”\n\nThe Dutch decision is the latest in a series oflegal blowsfor Meta.\n\nIn October, a New Mexico judgeordered Metato pay $25 billion, one of the largest-ever legal penalties for a tech giant. after the company was found to have misled users about its privacy practices.\n\nCourt penalties and settlements remain however, relatively small compared to the company’s earnings this year. In the third quarter of this year, it posted sales growth of 26% year-on-year to more than $64 billion.\n\nCNN’s Rose Roobeek contributed to this report.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+      "text": "tech accountability"
+    },
+    {
+      "url": "https://www.cnn.com/2026/06/22/asia/japan-upskirting-minor-offenders-intl-hnk-dst",
+      "text": "upskirting"
+    },
+    {
+      "url": "https://www.cnn.com/2026/08/27/tech/meta-settlement-impact-on-teens-business",
+      "text": "legal blows"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/21/tech/meta-25-billion-new-mexico-judgment",
+      "text": "ordered Meta"
+    }
+  ],
+  "hash": "449e60c528b33d3bbc4deb6426ea67f8ebf57f0ea662c5f14d2655ca0d6ed158",
+  "scraped_at": "2026-12-25T14:05:28.047549+00:00"
+}

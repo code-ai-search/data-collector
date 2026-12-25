@@ -1,0 +1,85 @@
+{
+  "url": "https://lite.cnn.com/2026/12/24/science/ai-astronomy-dwarf-planet-discovery",
+  "title": "AI helps discover possible dwarf planet, ushering in a new era for astronomy | CNN",
+  "date": "2026-12-25T14:05:30.069777+00:00",
+  "authors": [
+    "Jacopo Prisco"
+  ],
+  "text": "Source: CNN\n\nNolan Koblischke didn’t know what he was in for when he asked an AI model to search astronomical archives forPlanet Nine— a hypothetical giant planet that scientists have been hunting for a decade. It took only hours to find out.\n\n“I gave it thatprompt— ‘Please find Planet Nine’ — and went about my day, closed my laptop, went home from work,” said Koblischke, a doctoral student in astrophysics at the University of Toronto.\n\n“It was only much later in the day that I checked my phone and realized that it was talking about a significantly bright object, and looking into it, I knew that this was potentially a big deal.”\n\nThe AI model, Claude Fable 5.2 from Anthropic, had not found Planet Nine, but in five hours of computation and after writing its own code, it had discovered something else — a new dwarf planet candidate estimated to be one-third the size of Pluto. Dwarf planets are nearly round objects that orbit the sun but don’t meet the othercurrently accepted criteriato achieve planet status.\n\n“Of course, I had some initial skepticism, but once I saw it with my own eyes I knew this was real,” Koblischke said, “and I knew I needed to reach out to specialists, since I study galaxies and this was outside my field.”\n\nSince the discovery in November, Koblischke has worked with other researchers to confirm the dwarf planet and submit it to the International Astronomical Union’sMinor Planet Center, which tracks asteroids, comets and other small bodies in the solar system. The object obtained a provisional designation,2010 WD81, an initial step toward receiving a proper name and eventually being officially recognized as a dwarf planet.\n\n“I’ve attempted something like this before with previous AI models, and they never really turned up anything,” said Koblischke, who routinely throws difficult astronomy problems at AI models to test their capabilities. “Obviously, it didn’t find Planet Nine, but I wasn’t expecting it to turn up anything at all. It was a big surprise.”\n\nThe find is one of several recent AI-assisted discoveries of previously unnoticed objects in the solar system and beyond, signaling a new — potentially game-changing — trend in the field.\n\nFinding dwarf planets, asteroids and other moving objects traditionally starts with spotting a faint dot in telescope imagery that had changed location or wasn’t there before. The challenge is finding the same dot in other images, sometimes taken years apart, and linking those observations to reconstruct the object’s path across the sky.\n\nIf confirmed, the new dwarf planet would add to a short list made up of five officially recognized dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris. But the last addition to that list dates back to 2008, because it’s difficult to assess and trace these small objects billions of miles away from Earth.\n\nHowever, five other notable bodies — Gonggong, Quaoar, Sedna, Salacia and Orcus, all discovered between 2002 and 2007 — are currently classified as “nearly certainly” dwarf planets, according to a regularly updated list managed by Mike Brown, a professor of planetary astronomy at the California Institute of Technology.\n\nBrown is known as the “Pluto killer” after he and his colleagues’ 2005 discovery of Eris challenged planetary definitions, which forced Pluto’s demotion from ninth planet to dwarf planet. Pluto and most other dwarf planets inhabit theKuiper Belt, a vast ring of icy objects beyond Neptune’s orbit made up of leftovers from the solar system’s formation.\n\nPluto is one of the largest among the scores of icy bodies that exist there, but it doesn’t dominate its own orbit and therefore can’t have the same standing as the remaining eight planets, according to guidelines the International Astronomical Union laid out in 2006.\n\nAt last count, Brown’s list has 1,517 objects that could possibly be dwarf planets, with sizes ranging from that of Pluto at 2,375 kilometers (1,475 miles) in diameter to around 200 kilometers (124 miles) for the smallest entries.\n\nAI agents could start adding to that list quickly, as discoveries such as Koblischke’s — likely the 21st largest among the solar system’s candidate dwarf planets — show how these models can wade through large data archives far faster than traditional computer software.\n\n“The wave of AI-assisted discoveries is truly amazing,” said Brown, who wasn’t involved with the 2010 WD81 find, in an email. “Things that used to take me years to figure out how to do and efficiently hone can now be done by anyone using few keystrokes.”\n\nThe advent of AI is not a crisis for the astronomy field, but a liberation, Brown added. “I get to now spend my time thinking and understanding rather than coding and searching,” he said. “All new planets will absolutely be found with AI-assisted methods going forward. And then we will get to think about what it all means. I am delighted.”\n\nThe AI tool initially found 2010 WD81 in the publicly availabledatasetfrom NASA’s Transiting Exoplanet Survey Satellite, orTESS, which is primarily designed to hunt for exoplanets rather than solar system objects. Researchers confirmed the discovery by finding the same object in images from other telescopes dating as far back as 2010.\n\nA few days after Koblischke used Claude to find the dwarf planet candidate, a separate team at the Massachusetts Institute of Technology releasednew researchthat included the same object among 11 previously unidentified bodies orbiting the sun beyond Neptune.\n\nThe MIT team had independently discovered the object through a systematic search that also used AI tools, but only to assist with the analysis of telescope data, rather than having the AI model direct the search as Koblischke had done.\n\n“I use AI in a way that lets me understand each single step,” said Te Han, a postdoctoral researcher at MIT’s Kavli Institute, who led the research.\n\n“I still want to get involved, I want to understand what’s going on and be part of the science discovery,” he said, adding that this involvement makes it easier to comprehend the final results and convey them to others.\n\nHan said that AI has changed the way he works. “I was looking for hundreds of exoplanets and their radius, but to understand the science, I had to read hundreds of papers,” he said, referring to researchpublished last year.\n\n“It took me half a year to do that, and right at the point when I published that research, the newest AI tools came out,” he said. “It would have taken them maybe an hour to read all those papers and give me what I needed from each of them.”\n\nNow, Han and his colleagues have added Koblischke as a coauthor of a new study that contains the 2010 WD81 finding, which is currently under peer review.\n\nJust before the 2010 WD81 finding, another dwarf planet candidate,ED138, was discovered using traditional methods and data from the new Vera C. Rubin Observatory in Chile, which started operating in 2025 and is capable of imaging the entire visible sky every three days.\n\nKoblischke contacted the authors of that discovery, and one of them — Mario Jurić, the Rubin solar system lead scientist and a professor in the department of astronomy at the University of Washington — suggested looking for2010 WD81 in other archival data. It turned up in an image from the Subaru Telescope in Hawaii right at its predicted orbit.\n\nJurić is enthusiastic about the accelerated pace of discovery that AI tools seem to be enabling.\n\n“We’re in the ‘gold rush’ era right now,” he said in an email. “There are mountains of unexplored data that astronomers never got to, because it was hard to build and scale the software needed to search through it. AI has solved this problem: it’s read all the papers on how to build search algorithms, implements them in hours rather than the months, and then runs them over the data and finds things. It’s quite fascinating to see it in action.”\n\nThe use of AI also means that people without astronomy expertise can make discoveries.\n\n“Think of it as hunting for gold with a metal detector,” Jurić said. “You don’t need to know how to build one or even how it works to use it. That’s what we have now: lots of people sifting through unexplored sands with readily available metaphorical metal detectors. And that in no way diminishes the great work of the people driving the AI to do the work — there’s still a great deal of ingenuity, initiative, and perseverance needed.”\n\nAnother group also used Claude to find two dwarf planet candidates in November. The objects already have received provisional designations from the Minor Planet Center —2017 HT119and2022 TW58— and while they are estimated to be smaller than 2010 WD81, they still rank at No. 28 and 26, respectively, on Brown’s list of the largest dwarf planet candidates by size.\n\nThe authors of both discoveries are software engineers Joshua Wolk and Luke Farritor, along with AI researcher Will DePue. They used Claude to analyze data from the Rubin telescope.\n\n“I’d describe myself as a citizen scientist,” Wolk said in an email. “I’ve always been obsessed with public data, and astronomy has the richest datasets on the internet, so I figured it was the perfect field for AI discovery.”\n\nWolk has since launchedSkydex.org, a website for publishing, checking and sharing AI-assisted astronomical discoveries made using publicly available telescope data.\n\n“We’re going to uncover so many mysteries of the universe in the coming months,” he added. “There is this perfect storm of massive new datasets coming online, and huge upgrades to flagship AI models.”\n\nJust recently, the European Space Agencypublishedanother large amount of astronomical data from our galaxy and beyond as a result of more than five years of observations from its Gaia space observatory. Adding to otherexisting public archivesof telescope data, Gaia is likely to become another important source of AI-enabled discoveries.\n\n“The discovery of 2010 WD81 is a striking demonstration of where the field is heading,” said Konstantin Batygin, a professor of planetary science at Caltech. He was not involved with the finding.\n\n“The object sat in public archives for more than a decade, and an AI agent pulled it out in an afternoon,” Batygin said in an email. “AI is turning vast archival datasets into active hunting grounds, and it is dramatically shortening the path from a scientific idea to a test of that idea. I expect many more discoveries like this one, not because AI replaces astronomers, but because it lets each astronomer do far more.”\n\nBatygin, who proposed the existence of Planet Nine along with Brown in 2016, said he believes AI will be crucial in settling the debate around the yet unseen planet.\n\n“The fact that a hunt for Planet Nine turned up a new dwarf planet candidate along the way shows that every pass through the data now has the potential to reveal something new,” he said.\n\n“I’m optimistic that the combination of Rubin and AI will finally let us settle the Planet Nine question.”\n\nSign up forCNN’s Wonder Theory science newsletter. Explore the universe with news on fascinating discoveries, scientific advancements and more.\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.cnn.com/2024/11/05/science/planet-nine-kuiper-belt-latest-evidence",
+      "text": "Planet Nine"
+    },
+    {
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "text": "prompt"
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/planets/what-is-a-planet/",
+      "text": "currently accepted criteria"
+    },
+    {
+      "url": "https://minorplanetcenter.net/",
+      "text": "Minor Planet Center"
+    },
+    {
+      "url": "https://minorplanetcenter.net/mpec/K26/K26XG2.html",
+      "text": "2010 WD81"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/30/science/video/pluto-demotion-dwarf-planet-discovery-scinf-ftrs-vrtc",
+      "text": "Pluto killer"
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/",
+      "text": "Kuiper Belt"
+    },
+    {
+      "url": "https://archive.stsci.edu/missions-and-data/tess",
+      "text": "dataset"
+    },
+    {
+      "url": "https://www.cnn.com/2018/04/18/us/nasa-tess-satellite-launch",
+      "text": "TESS"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.18452",
+      "text": "new research"
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.3847/2041-8213/ade794?utm_source=chatgpt.com",
+      "text": "published last year"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/28/science/ed138-dwarf-planet-candidate-beyond-pluto",
+      "text": "ED138"
+    },
+    {
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26X26.html",
+      "text": "2017 HT119"
+    },
+    {
+      "url": "https://www.minorplanetcenter.net/mpec/K26/K26X28.html",
+      "text": "2022 TW58"
+    },
+    {
+      "url": "http://Skydex.org",
+      "text": "Skydex.org"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/02/science/esa-gaia-milky-way-map",
+      "text": "published"
+    },
+    {
+      "url": "https://archive.stsci.edu/?utm_source=chatgpt.com",
+      "text": "existing public archives"
+    },
+    {
+      "url": "https://www.cnn.com/newsletters/wonder-theory?source=nl-acq_article",
+      "text": "CNN’s Wonder Theory science newsletter"
+    }
+  ],
+  "hash": "8ed2acf9f24793303f2d815fa0a8edc79664185f2b2402ce07813e80e3629595",
+  "scraped_at": "2026-12-25T14:05:30.069792+00:00"
+}
