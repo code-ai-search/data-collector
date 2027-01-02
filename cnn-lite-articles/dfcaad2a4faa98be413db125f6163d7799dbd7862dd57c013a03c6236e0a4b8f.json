@@ -1,0 +1,29 @@
+{
+  "url": "https://lite.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography",
+  "title": "AI advances could weaken internet encryption, US agencies warn | CNN Business",
+  "date": "2027-01-02T13:56:53.835550+00:00",
+  "authors": [
+    "Sean Lyngaas"
+  ],
+  "text": "Source: CNN\n\nUS government agencies warned on Wednesday that artificial intelligence could threaten encryption standards widely used to protect internet users, urging organizations to strengthen their cyber defenses.\n\nThestatement, released by the National Security Agency, the White House cyber office and others, marks the first time that federal agencies have publicly identified potential vulnerabilities in the cryptography that underpins the internet.Cryptographyis the process of encoding information, such as online bank statements or private emails, to protect it from hackers.\n\nThe statement identified four categories of cryptographic algorithms that could be at risk from rapidly advancing AI. At the moment, there is not an immediate or widespread risk of a cyberattack exploiting such weaknesses in the cryptography that underpins the internet. But US officials on Wednesday said demonstrations from AI labs such as Anthropic and OpenAI prompted a public call for organizations to adopt stronger defenses.\n\n“Urgency has increased” to transition to more secure encryption standards because of the AI labs’ breakthroughs, a senior administration official told reporters on Wednesday.\n\nMany major companies and government agencies have already moved away from the most at-risk algorithms. But the fourth category concerns “elliptic curve cryptography,” which helps protect users’ connections to websites, send encrypted messages through popular apps and other activities.\n\n“Elliptic curve cryptography should be quickly transitioned” to more secure methods, the agencies said on Wednesday.\n\nModern cryptography generally uses public and private “keys,” or strings of numbers, to scramble and decrypt information sent between two parties. A second senior administration official told reporters on Wednesday that AI labs had “presented to us mathematical ways to speed up” ways to reveal private keys.\n\nThe US government for several years has been urging organizations to develop a plan to transition to so-called “post-quantum” cryptography, or cryptography that can withstand attacks from powerful quantum computers. The United States, China and other powers are in a race to develop such a computer.\n\nWednesday’s government announcement was not meant to cause panic but to double-down on more secure computing methods, experts told CNN.\n\n“The security we get from cryptography depends as much on our ability to replace it as it does on how difficult it is to break,” said Ryan Hurst, a cryptography expert and founder of security firm Peculiar Ventures. “Historically, we’ve measured cryptographic migrations in decades. We may no longer have that luxury.”\n\nThe US government disclosure ends weeks of uncertainty about the threat posed by advances in AI to existing forms of cryptography.\n\nOn December 2, the NSA confirmed that frontier AI labs made “recent discoveries that impact the security of some cryptographic systems currently in use” and urged organizes that protect classified information to “immediately accelerate the transition to post-quantum cryptography.”\n\nIn a rare joint statement that same day, tech giants Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle endorsed moving faster towards stronger cryptography but offered no details about the breakthrough.\n\n“Without solid information, people are panicking, and panic is an expensive way to do major IT upgrades,” Christopher Soghoian, a technologist and privacy advocate,wrotethis month.\n\nHurst, who previously worked at tech firms like Google and Microsoft, said the transition to stronger cryptography will be challenging for many organizations.\n\n“I’m optimistic about the long term,” he said. “It’s the transition from where we are today to where we need to be that concerns me.”\n\nSee Full Web Article",
+  "links": [
+    {
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "text": "statement"
+    },
+    {
+      "url": "https://www.cnn.com/2026/12/03/business/encryption-threat-post-quantum-computing-intl",
+      "text": "Cryptography"
+    },
+    {
+      "url": "https://www.cnn.com/2026/05/17/science/quantum-computing-cybersecurity-q-day",
+      "text": "elliptic curve cryptography"
+    },
+    {
+      "url": "https://soghoian.net/blog/silence-at-nist-panic-on-x/",
+      "text": "wrote"
+    }
+  ],
+  "hash": "dfcaad2a4faa98be413db125f6163d7799dbd7862dd57c013a03c6236e0a4b8f",
+  "scraped_at": "2027-01-02T13:56:53.835568+00:00"
+}
